@@ -1,0 +1,2932 @@
+[
+ {
+  "intent": "doubt",
+  "concept": "backprop",
+  "misconception": "m_sigmoid_deriv",
+  "text": "Why is the sigmoid derivative a problem if it can be as large as 1?",
+  "paraphrase_of": null,
+  "id": "t000"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-1",
+    "correct": false
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "2",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "31",
+    "correct": false
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "432",
+    "correct": false
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "1.5",
+    "correct": false
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": false
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "10",
+    "correct": false
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "perceptron"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.2,
+   "backprop": 0.3,
+   "conv": 0.3,
+   "pooling": 0.37,
+   "rnn": 0.4,
+   "lstm": 0.5,
+   "attention": 0.5,
+   "transformer": 0.41
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t001"
+ },
+ {
+  "intent": "explain",
+  "concept": "rnn",
+  "text": "Explain what the hidden state of an RNN is.",
+  "paraphrase_of": null,
+  "id": "t002"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "rnn",
+  "qid": "q_rn2",
+  "student_answer": "My answer is 10.",
+  "gt_correct": false,
+  "gt_misconception": "m_rnn_newweights",
+  "text": "Question: An RNN is applied to sequences of length 100 instead of 10. By what factor does its number of parameters change?\nMy answer: My answer is 10.\nIs this right?",
+  "id": "t003"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "backprop",
+  "qid": "q_bp1",
+  "student_answer": "My answer is 1.2.",
+  "gt_correct": false,
+  "gt_misconception": "m_gd_sign",
+  "text": "Question: A weight w = 1.0 has gradient dL/dw = 0.4. With learning rate 0.5, what is w after one gradient-descent step?\nMy answer: My answer is 1.2.\nIs this right?",
+  "id": "t004"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "transformer",
+  "qid": "q_tf1",
+  "student_answer": "I think it's 64.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: A Transformer has d_model = 512 and 8 attention heads. What is the dimension d_k of each head?\nMy answer: I think it's 64.\nIs this right?",
+  "id": "t005"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "Explain what the bias term does in a neuron.",
+  "paraphrase_of": null,
+  "id": "t006"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "rnn",
+  "qid": "q_rn4",
+  "student_answer": "We unroll the RNN over the time steps and backpropagate the gradients through all steps, summing them for the shared weights.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: Explain backpropagation through time (BPTT).\nMy answer: We unroll the RNN over the time steps and backpropagate the gradients through all steps, summing them for the shared weights.\nIs this right?",
+  "id": "t007"
+ },
+ {
+  "intent": "doubt",
+  "concept": "backprop",
+  "misconception": "m_lr_bigger_better",
+  "text": "My loss is exploding. Should I increase the learning rate to converge faster?",
+  "paraphrase_of": null,
+  "id": "t008"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": false
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "attention"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.9,
+   "backprop": 0.61,
+   "conv": 0.71,
+   "pooling": 0.72,
+   "rnn": 0.71,
+   "lstm": 0.73,
+   "attention": 0.55,
+   "transformer": 0.13
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t009"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "backprop",
+  "qid": "q_bp3",
+  "student_answer": "A",
+  "gt_correct": false,
+  "gt_misconception": "m_lr_bigger_better",
+  "text": "Question: Your training loss oscillates and keeps growing. The most likely fix is to: (A) increase the learning rate (B) decrease the learning rate\nMy answer: A\nIs this right?",
+  "id": "t010"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "Can you explain what a perceptron computes?",
+  "paraphrase_of": null,
+  "id": "t011"
+ },
+ {
+  "intent": "quiz",
+  "concept": "conv",
+  "text": "Test me on CNN parameter counting.",
+  "id": "t012"
+ },
+ {
+  "intent": "doubt",
+  "concept": "pooling",
+  "misconception": "m_pool_channels",
+  "text": "Doesn't pooling also reduce the number of channels?",
+  "paraphrase_of": null,
+  "id": "t013"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "attention",
+  "qid": "q_at4",
+  "student_answer": "Q, K and V are three random matrices that are fixed and never learned.",
+  "gt_correct": false,
+  "gt_misconception": null,
+  "text": "Question: What are queries, keys and values in attention?\nMy answer: Q, K and V are three random matrices that are fixed and never learned.\nIs this right?",
+  "id": "t014"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "pooling",
+  "qid": "q_pl2",
+  "student_answer": "My answer is 4.",
+  "gt_correct": false,
+  "gt_misconception": "m_pool_params",
+  "text": "Question: How many learnable parameters does a 2x2 max-pooling layer have?\nMy answer: My answer is 4.\nIs this right?",
+  "id": "t015"
+ },
+ {
+  "intent": "doubt",
+  "concept": "perceptron",
+  "misconception": "m_relu_neg",
+  "text": "Isn't ReLU(-2) equal to -2? I thought ReLU just passes values through.",
+  "paraphrase_of": null,
+  "id": "t016"
+ },
+ {
+  "intent": "doubt",
+  "concept": "attention",
+  "misconception": "m_attn_linear_cost",
+  "text": "If I double the sequence length, does attention cost just double?",
+  "paraphrase_of": null,
+  "id": "t017"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "perceptron",
+  "qid": "q_per4",
+  "student_answer": "Because without them the whole network is just one linear function, so it can't learn things like XOR.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: Why do neural networks need non-linear activation functions?\nMy answer: Because without them the whole network is just one linear function, so it can't learn things like XOR.\nIs this right?",
+  "id": "t018"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "Explain the difference between sigmoid, tanh and ReLU.",
+  "paraphrase_of": null,
+  "id": "t019"
+ },
+ {
+  "intent": "explain",
+  "concept": "rnn",
+  "text": "What is the difference between an RNN and an LSTM?",
+  "paraphrase_of": null,
+  "id": "t020"
+ },
+ {
+  "intent": "quiz",
+  "concept": "perceptron",
+  "text": "Give me a practice question on activation functions.",
+  "id": "t021"
+ },
+ {
+  "intent": "doubt",
+  "concept": "rnn",
+  "misconception": "m_rnn_longmem",
+  "text": "Why do vanilla RNNs struggle with long sentences if they keep a hidden state?",
+  "paraphrase_of": null,
+  "id": "t022"
+ },
+ {
+  "intent": "quiz",
+  "concept": "pooling",
+  "text": "Give me a quick question on pooling layers.",
+  "id": "t023"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "rnn",
+  "qid": "q_rn3",
+  "student_answer": "A",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: The main difficulty when training vanilla RNNs on long sequences is: (A) vanishing/exploding gradients (B) the model has too few parameters to store the sequence\nMy answer: A\nIs this right?",
+  "id": "t024"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Explain the causal mask in a Transformer decoder.",
+  "paraphrase_of": null,
+  "id": "t025"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "lstm",
+  "qid": "q_ls4",
+  "student_answer": "Because the cell state is updated additively, gradients can flow through many steps without shrinking much.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: Why do LSTMs suffer less from vanishing gradients than vanilla RNNs?\nMy answer: Because the cell state is updated additively, gradients can flow through many steps without shrinking much.\nIs this right?",
+  "id": "t026"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "lstm",
+  "qid": "q_ls1",
+  "student_answer": "I think it's 2.4.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: An LSTM has c_{t-1} = 2, forget gate f = 0.9, input gate i = 1 and candidate g = 0.6. What is c_t?\nMy answer: I think it's 2.4.\nIs this right?",
+  "id": "t027"
+ },
+ {
+  "intent": "explain",
+  "concept": "pooling",
+  "text": "Explain why CNNs use pooling.",
+  "paraphrase_of": null,
+  "id": "t028"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Explain multi-head attention.",
+  "paraphrase_of": null,
+  "id": "t029"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "conv",
+  "qid": "q_cv3",
+  "student_answer": "I think it's 3.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: A 7x7 input, 3x3 kernel, stride 2, no padding. What is the output width?\nMy answer: I think it's 3.\nIs this right?",
+  "id": "t030"
+ },
+ {
+  "intent": "quiz",
+  "concept": "rnn",
+  "text": "Quiz me on recurrent neural networks.",
+  "id": "t031"
+ },
+ {
+  "intent": "explain",
+  "concept": "attention",
+  "text": "Explain scaled dot-product attention.",
+  "paraphrase_of": null,
+  "id": "t032"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "transformer",
+  "qid": "q_tf2",
+  "student_answer": "B",
+  "gt_correct": false,
+  "gt_misconception": "m_tf_order",
+  "text": "Question: Without positional encodings, a Transformer's self-attention: (A) has no information about token order (B) still knows token order from the attention weights\nMy answer: B\nIs this right?",
+  "id": "t033"
+ },
+ {
+  "intent": "explain",
+  "concept": "lstm",
+  "text": "Explain how LSTMs help with vanishing gradients.",
+  "paraphrase_of": null,
+  "id": "t034"
+ },
+ {
+  "intent": "doubt",
+  "concept": "lstm",
+  "misconception": "m_gate_relu",
+  "text": "Do LSTM gates use ReLU activations?",
+  "paraphrase_of": null,
+  "id": "t035"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "I don't understand why neural networks need activation functions.",
+  "paraphrase_of": null,
+  "id": "t036"
+ },
+ {
+  "intent": "doubt",
+  "concept": "rnn",
+  "misconception": "m_rnn_newweights",
+  "text": "Does an RNN have different weights for every time step?",
+  "paraphrase_of": null,
+  "id": "t037"
+ },
+ {
+  "intent": "doubt",
+  "concept": "transformer",
+  "misconception": "m_tf_mask",
+  "text": "Can a decoder token look at future tokens during training?",
+  "paraphrase_of": null,
+  "id": "t038"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "Explain how to calculate the output size of a convolution layer.",
+  "paraphrase_of": null,
+  "id": "t039"
+ },
+ {
+  "intent": "quiz",
+  "concept": "transformer",
+  "text": "Give me a question about multi-head attention.",
+  "id": "t040"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "Explain what padding and stride do in convolution.",
+  "paraphrase_of": null,
+  "id": "t041"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "attention",
+  "qid": "q_at3",
+  "student_answer": "I think it's 4.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: Sequence length doubles from 512 to 1024 tokens. By what factor does the self-attention score matrix grow?\nMy answer: I think it's 4.\nIs this right?",
+  "id": "t042"
+ },
+ {
+  "intent": "doubt",
+  "concept": "perceptron",
+  "misconception": "m_bias_unneeded",
+  "text": "Do we even need the bias term? It seems unnecessary.",
+  "paraphrase_of": null,
+  "id": "t043"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "perceptron",
+  "qid": "q_per3",
+  "student_answer": "B",
+  "gt_correct": false,
+  "gt_misconception": "m_linear_stack",
+  "text": "Question: Three stacked linear layers with no activation functions are equivalent to: (A) a single linear layer (B) a deeper, more expressive non-linear model\nMy answer: B\nIs this right?",
+  "id": "t044"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "Explain how gradient descent updates the weights.",
+  "paraphrase_of": null,
+  "id": "t045"
+ },
+ {
+  "intent": "doubt",
+  "concept": "conv",
+  "misconception": "m_bias_forget",
+  "text": "When counting conv parameters, do biases count too?",
+  "paraphrase_of": null,
+  "id": "t046"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "pooling",
+  "qid": "q_pl4",
+  "student_answer": "Pooling learns which features are important by training its weights.",
+  "gt_correct": false,
+  "gt_misconception": null,
+  "text": "Question: Why do CNNs use pooling layers?\nMy answer: Pooling learns which features are important by training its weights.\nIs this right?",
+  "id": "t047"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "0.8",
+    "correct": false
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "C",
+    "correct": false
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "64",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "backprop",
+   "pooling"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.85,
+   "backprop": 0.58,
+   "conv": 0.68,
+   "pooling": 0.48,
+   "rnn": 0.37,
+   "lstm": 0.33,
+   "attention": 0.08,
+   "transformer": 0.18
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t048"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "conv",
+  "qid": "q_cv5",
+  "student_answer": "Each position in the image gets its own filter, which lets the CNN learn location-specific features.",
+  "gt_correct": false,
+  "gt_misconception": null,
+  "text": "Question: What is parameter sharing in CNNs and why does it help?\nMy answer: Each position in the image gets its own filter, which lets the CNN learn location-specific features.\nIs this right?",
+  "id": "t049"
+ },
+ {
+  "intent": "explain",
+  "concept": "attention",
+  "text": "Explain the attention mechanism.",
+  "paraphrase_of": null,
+  "id": "t050"
+ },
+ {
+  "intent": "doubt",
+  "concept": "perceptron",
+  "misconception": "m_linear_stack",
+  "text": "Why can't I just stack lots of linear layers to get a more powerful model?",
+  "paraphrase_of": null,
+  "id": "t051"
+ },
+ {
+  "intent": "doubt",
+  "concept": "backprop",
+  "misconception": "m_gd_sign",
+  "text": "Shouldn't we add the gradient to the weight to reduce the loss?",
+  "paraphrase_of": null,
+  "id": "t052"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "rnn",
+  "qid": "q_rn1",
+  "student_answer": "A",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: In a vanilla RNN, the weights used at time step 1 and time step 50 are: (A) the same (B) different\nMy answer: A\nIs this right?",
+  "id": "t053"
+ },
+ {
+  "intent": "doubt",
+  "concept": "conv",
+  "misconception": "m_out_nk",
+  "text": "Why is the output of a 5x5 input with a 3x3 filter 3x3 and not 2x2?",
+  "paraphrase_of": null,
+  "id": "t054"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "0.8",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "2",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "5",
+    "correct": false
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "64",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "backprop"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.95,
+   "backprop": 0.43,
+   "conv": 0.24,
+   "pooling": 0.29,
+   "rnn": 0.53,
+   "lstm": 0.63,
+   "attention": 0.32,
+   "transformer": 0.42
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t055"
+ },
+ {
+  "intent": "quiz",
+  "concept": "transformer",
+  "text": "Quiz me on Transformers.",
+  "id": "t056"
+ },
+ {
+  "intent": "doubt",
+  "concept": "transformer",
+  "misconception": "m_tf_heads",
+  "text": "Does each attention head use the full 512 dimensions of d_model?",
+  "paraphrase_of": null,
+  "id": "t057"
+ },
+ {
+  "intent": "doubt",
+  "concept": "lstm",
+  "misconception": "m_forget_inverse",
+  "text": "If the forget gate is 1, does the LSTM forget everything?",
+  "paraphrase_of": null,
+  "id": "t058"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "How are the parameters of a convolutional layer counted?",
+  "paraphrase_of": null,
+  "id": "t059"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": false
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "1.2",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "2",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "432",
+    "correct": false
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "10",
+    "correct": false
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "I am not sure",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "perceptron"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.2,
+   "backprop": 0.3,
+   "conv": 0.08,
+   "pooling": 0.18,
+   "rnn": 0.4,
+   "lstm": 0.5,
+   "attention": 0.47,
+   "transformer": 0.57
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t060"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "backprop",
+  "qid": "q_bp4",
+  "student_answer": "The chain rule lets us multiply local derivatives backwards through the layers to get the gradient for every weight.",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: Explain the role of the chain rule in backpropagation.\nMy answer: The chain rule lets us multiply local derivatives backwards through the layers to get the gradient for every weight.\nIs this right?",
+  "id": "t061"
+ },
+ {
+  "intent": "explain",
+  "concept": "lstm",
+  "text": "Explain how the LSTM cell state is updated.",
+  "paraphrase_of": null,
+  "id": "t062"
+ },
+ {
+  "intent": "doubt",
+  "concept": "attention",
+  "misconception": "m_attn_scale",
+  "text": "Why do we divide by sqrt(d_k) and not just d_k in attention?",
+  "paraphrase_of": null,
+  "id": "t063"
+ },
+ {
+  "intent": "quiz",
+  "concept": "lstm",
+  "text": "Give me a practice problem on LSTM gates.",
+  "id": "t064"
+ },
+ {
+  "intent": "quiz",
+  "concept": "attention",
+  "text": "Test my understanding of attention.",
+  "id": "t065"
+ },
+ {
+  "intent": "doubt",
+  "concept": "pooling",
+  "misconception": "m_pool_avg",
+  "text": "Isn't max pooling just taking the average of the window?",
+  "paraphrase_of": null,
+  "id": "t066"
+ },
+ {
+  "intent": "quiz",
+  "concept": "conv",
+  "text": "Give me a question about convolution output sizes.",
+  "id": "t067"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "conv",
+  "qid": "q_cv2",
+  "student_answer": "My answer is 31.",
+  "gt_correct": false,
+  "gt_misconception": "m_out_nk",
+  "text": "Question: A 32x32 input, 5x5 kernel, stride 1, padding 2. What is the output width?\nMy answer: My answer is 31.\nIs this right?",
+  "id": "t068"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "attention",
+  "qid": "q_at1",
+  "student_answer": "My answer is 64.",
+  "gt_correct": false,
+  "gt_misconception": "m_attn_scale",
+  "text": "Question: In scaled dot-product attention with d_k = 64, QK^T is divided by what number?\nMy answer: My answer is 64.\nIs this right?",
+  "id": "t069"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Explain positional encoding in Transformers.",
+  "paraphrase_of": null,
+  "id": "t070"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "0.8",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "31",
+    "correct": false
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "432",
+    "correct": false
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "1.5",
+    "correct": false
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "conv",
+   "transformer"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.9,
+   "backprop": 0.71,
+   "conv": 0.26,
+   "pooling": 0.15,
+   "rnn": 0.81,
+   "lstm": 0.76,
+   "attention": 0.61,
+   "transformer": 0.37
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t071"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "I don't understand how convolution works in a CNN.",
+  "paraphrase_of": null,
+  "id": "t072"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "conv",
+  "qid": "q_cv4",
+  "student_answer": "448",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: A conv layer has 3 input channels and 16 filters of size 3x3, with biases. How many learnable parameters does it have?\nMy answer: 448\nIs this right?",
+  "id": "t073"
+ },
+ {
+  "intent": "explain",
+  "concept": "pooling",
+  "text": "Explain what max pooling does.",
+  "paraphrase_of": null,
+  "id": "t074"
+ },
+ {
+  "intent": "doubt",
+  "concept": "attention",
+  "misconception": "m_attn_nosum",
+  "text": "Do attention weights have to sum to one?",
+  "paraphrase_of": null,
+  "id": "t075"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Explain the Transformer architecture.",
+  "paraphrase_of": null,
+  "id": "t076"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "perceptron",
+  "qid": "q_per4",
+  "student_answer": "Activation functions make the network train faster by normalising the outputs.",
+  "gt_correct": false,
+  "gt_misconception": null,
+  "text": "Question: Why do neural networks need non-linear activation functions?\nMy answer: Activation functions make the network train faster by normalising the outputs.\nIs this right?",
+  "id": "t077"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "4",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "pooling",
+   "transformer"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.85,
+   "backprop": 0.68,
+   "conv": 0.78,
+   "pooling": 0.07,
+   "rnn": 0.62,
+   "lstm": 0.72,
+   "attention": 0.6,
+   "transformer": 0.53
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t078"
+ },
+ {
+  "intent": "explain",
+  "concept": "pooling",
+  "text": "Explain the difference between max pooling and average pooling.",
+  "paraphrase_of": null,
+  "id": "t079"
+ },
+ {
+  "intent": "explain",
+  "concept": "attention",
+  "text": "Explain what self-attention is.",
+  "paraphrase_of": null,
+  "id": "t080"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": false
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "64",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "2",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "rnn"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.95,
+   "backprop": 0.83,
+   "conv": 0.82,
+   "pooling": 0.75,
+   "rnn": 0.46,
+   "lstm": 0.56,
+   "attention": 0.22,
+   "transformer": 0.32
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t081"
+ },
+ {
+  "intent": "doubt",
+  "concept": "pooling",
+  "misconception": "m_pool_params",
+  "text": "How are the weights of a max-pooling layer learned?",
+  "paraphrase_of": null,
+  "id": "t082"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": false
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "0.8",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "2",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": false
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "conv"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.85,
+   "backprop": 0.78,
+   "conv": 0.42,
+   "pooling": 0.52,
+   "rnn": 0.84,
+   "lstm": 0.68,
+   "attention": 0.74,
+   "transformer": 0.74
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t083"
+ },
+ {
+  "intent": "explain",
+  "concept": "rnn",
+  "text": "Explain how a recurrent neural network processes a sequence.",
+  "paraphrase_of": null,
+  "id": "t084"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "transformer",
+  "qid": "q_tf3",
+  "student_answer": "B",
+  "gt_correct": false,
+  "gt_misconception": "m_tf_mask",
+  "text": "Question: In a decoder with a causal mask, token 5 can attend to: (A) tokens 1 to 5 (B) all tokens in the sequence\nMy answer: B\nIs this right?",
+  "id": "t085"
+ },
+ {
+  "intent": "explain",
+  "concept": "lstm",
+  "text": "Explain the gates in an LSTM.",
+  "paraphrase_of": null,
+  "id": "t086"
+ },
+ {
+  "intent": "quiz",
+  "concept": "backprop",
+  "text": "Quiz me on gradient descent.",
+  "id": "t087"
+ },
+ {
+  "intent": "doubt",
+  "concept": "conv",
+  "misconception": "m_out_stride",
+  "text": "Does the stride change the output size of a convolution?",
+  "paraphrase_of": null,
+  "id": "t088"
+ },
+ {
+  "intent": "explain",
+  "concept": "rnn",
+  "text": "Explain backpropagation through time.",
+  "paraphrase_of": null,
+  "id": "t089"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "conv",
+  "qid": "q_cv1",
+  "student_answer": "My answer is 2.",
+  "gt_correct": false,
+  "gt_misconception": "m_out_nk",
+  "text": "Question: A 5x5 image is convolved with a 3x3 filter, stride 1, no padding. What is the output width?\nMy answer: My answer is 2.\nIs this right?",
+  "id": "t090"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "Can you explain backpropagation in simple terms?",
+  "paraphrase_of": null,
+  "id": "t091"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "8",
+    "correct": false
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "C",
+    "correct": false
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "64",
+    "correct": true
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   }
+  ],
+  "gt_frontier": [
+   "lstm",
+   "attention"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.85,
+   "backprop": 0.73,
+   "conv": 0.76,
+   "pooling": 0.68,
+   "rnn": 0.83,
+   "lstm": 0.22,
+   "attention": 0.4,
+   "transformer": 0.5
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t092"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "Explain what the learning rate controls.",
+  "paraphrase_of": null,
+  "id": "t093"
+ },
+ {
+  "intent": "doubt",
+  "concept": "transformer",
+  "misconception": "m_tf_order",
+  "text": "Why do Transformers need positional encodings if attention already sees all tokens?",
+  "paraphrase_of": null,
+  "id": "t094"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "0.8",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "pooling",
+   "attention"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.95,
+   "backprop": 0.91,
+   "conv": 0.63,
+   "pooling": 0.52,
+   "rnn": 0.69,
+   "lstm": 0.77,
+   "attention": 0.43,
+   "transformer": 0.43
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t095"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "perceptron",
+  "qid": "q_per1",
+  "student_answer": "My answer is -1.",
+  "gt_correct": false,
+  "gt_misconception": "m_bias_unneeded",
+  "text": "Question: A neuron has weights [2, -1], bias 0.5 and input [1, 3]. What is the pre-activation z?\nMy answer: My answer is -1.\nIs this right?",
+  "id": "t096"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "Explain the vanishing gradient problem.",
+  "paraphrase_of": null,
+  "id": "t097"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "lstm",
+  "qid": "q_ls3",
+  "student_answer": "C",
+  "gt_correct": false,
+  "gt_misconception": "m_gate_relu",
+  "text": "Question: LSTM gate activations lie in the range: (A) (0, 1) (B) (-1, 1) (C) [0, infinity)\nMy answer: C\nIs this right?",
+  "id": "t098"
+ },
+ {
+  "intent": "next",
+  "concept": null,
+  "history": [
+   {
+    "qid": "q_per1",
+    "concept": "perceptron",
+    "answer": "-0.5",
+    "correct": true
+   },
+   {
+    "qid": "q_per2",
+    "concept": "perceptron",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_per3",
+    "concept": "perceptron",
+    "answer": "?",
+    "correct": true
+   },
+   {
+    "qid": "q_bp1",
+    "concept": "backprop",
+    "answer": "0.8",
+    "correct": true
+   },
+   {
+    "qid": "q_bp2",
+    "concept": "backprop",
+    "answer": "0.25",
+    "correct": true
+   },
+   {
+    "qid": "q_bp3",
+    "concept": "backprop",
+    "answer": "B",
+    "correct": true
+   },
+   {
+    "qid": "q_cv1",
+    "concept": "conv",
+    "answer": "3",
+    "correct": true
+   },
+   {
+    "qid": "q_cv2",
+    "concept": "conv",
+    "answer": "32",
+    "correct": true
+   },
+   {
+    "qid": "q_cv3",
+    "concept": "conv",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_cv4",
+    "concept": "conv",
+    "answer": "448",
+    "correct": true
+   },
+   {
+    "qid": "q_pl1",
+    "concept": "pooling",
+    "answer": "3",
+    "correct": false
+   },
+   {
+    "qid": "q_pl2",
+    "concept": "pooling",
+    "answer": "0",
+    "correct": true
+   },
+   {
+    "qid": "q_pl3",
+    "concept": "pooling",
+    "answer": "8",
+    "correct": true
+   },
+   {
+    "qid": "q_rn1",
+    "concept": "rnn",
+    "answer": "I am not sure",
+    "correct": false
+   },
+   {
+    "qid": "q_rn2",
+    "concept": "rnn",
+    "answer": "1",
+    "correct": true
+   },
+   {
+    "qid": "q_rn3",
+    "concept": "rnn",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls1",
+    "concept": "lstm",
+    "answer": "2.4",
+    "correct": true
+   },
+   {
+    "qid": "q_ls2",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_ls3",
+    "concept": "lstm",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_at1",
+    "concept": "attention",
+    "answer": "64",
+    "correct": false
+   },
+   {
+    "qid": "q_at2",
+    "concept": "attention",
+    "answer": "B",
+    "correct": false
+   },
+   {
+    "qid": "q_at3",
+    "concept": "attention",
+    "answer": "4",
+    "correct": true
+   },
+   {
+    "qid": "q_tf1",
+    "concept": "transformer",
+    "answer": "512",
+    "correct": false
+   },
+   {
+    "qid": "q_tf2",
+    "concept": "transformer",
+    "answer": "A",
+    "correct": true
+   },
+   {
+    "qid": "q_tf3",
+    "concept": "transformer",
+    "answer": "B",
+    "correct": false
+   }
+  ],
+  "gt_frontier": [
+   "attention"
+  ],
+  "hidden_mastery": {
+   "perceptron": 0.95,
+   "backprop": 0.9,
+   "conv": 0.84,
+   "pooling": 0.94,
+   "rnn": 0.71,
+   "lstm": 0.81,
+   "attention": 0.38,
+   "transformer": 0.48
+  },
+  "text": "Based on my results so far, what should I study next?",
+  "id": "t099"
+ },
+ {
+  "intent": "evaluate",
+  "concept": "lstm",
+  "qid": "q_ls2",
+  "student_answer": "A",
+  "gt_correct": true,
+  "gt_misconception": null,
+  "text": "Question: A forget-gate value of 1.0 means the LSTM: (A) keeps the previous cell state entirely (B) erases the previous cell state\nMy answer: A\nIs this right?",
+  "id": "t100"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "What is the difference between a CNN and an RNN?",
+  "paraphrase_of": null,
+  "id": "t101"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "How do sigmoid, tanh and ReLU activations differ?",
+  "paraphrase_of": "Explain the difference between sigmoid, tanh and ReLU.",
+  "id": "t102"
+ },
+ {
+  "intent": "doubt",
+  "concept": "backprop",
+  "misconception": "m_gd_sign",
+  "text": "Why do we subtract the gradient instead of adding it?",
+  "paraphrase_of": "Shouldn't we add the gradient to the weight to reduce the loss?",
+  "id": "t103"
+ },
+ {
+  "intent": "explain",
+  "concept": "perceptron",
+  "text": "What exactly does a single perceptron calculate?",
+  "paraphrase_of": "Can you explain what a perceptron computes?",
+  "id": "t104"
+ },
+ {
+  "intent": "explain",
+  "concept": "lstm",
+  "text": "What do the forget, input and output gates of an LSTM do?",
+  "paraphrase_of": "Explain the gates in an LSTM.",
+  "id": "t105"
+ },
+ {
+  "intent": "explain",
+  "concept": "attention",
+  "text": "Can you explain how attention works in neural networks?",
+  "paraphrase_of": "Explain the attention mechanism.",
+  "id": "t106"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "Explain backprop to me simply, please.",
+  "paraphrase_of": "Can you explain backpropagation in simple terms?",
+  "id": "t107"
+ },
+ {
+  "intent": "doubt",
+  "concept": "rnn",
+  "misconception": "m_rnn_newweights",
+  "text": "Are there separate weights at each time step in an RNN?",
+  "paraphrase_of": "Does an RNN have different weights for every time step?",
+  "id": "t108"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Give me an overview of how a Transformer is built.",
+  "paraphrase_of": "Explain the Transformer architecture.",
+  "id": "t109"
+ },
+ {
+  "intent": "doubt",
+  "concept": "lstm",
+  "misconception": "m_forget_inverse",
+  "text": "Does a forget gate value of 1 erase the memory?",
+  "paraphrase_of": "If the forget gate is 1, does the LSTM forget everything?",
+  "id": "t110"
+ },
+ {
+  "intent": "doubt",
+  "concept": "perceptron",
+  "misconception": "m_linear_stack",
+  "text": "If I stack many linear layers, won't the model become more expressive?",
+  "paraphrase_of": "Why can't I just stack lots of linear layers to get a more powerful model?",
+  "id": "t111"
+ },
+ {
+  "intent": "doubt",
+  "concept": "pooling",
+  "misconception": "m_pool_params",
+  "text": "What does a pooling layer learn during training?",
+  "paraphrase_of": "How are the weights of a max-pooling layer learned?",
+  "id": "t112"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "What is meant by vanishing gradients?",
+  "paraphrase_of": "Explain the vanishing gradient problem.",
+  "id": "t113"
+ },
+ {
+  "intent": "explain",
+  "concept": "rnn",
+  "text": "How does an RNN handle sequential input?",
+  "paraphrase_of": "Explain how a recurrent neural network processes a sequence.",
+  "id": "t114"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "How do I compute the output dimensions after a conv layer?",
+  "paraphrase_of": "Explain how to calculate the output size of a convolution layer.",
+  "id": "t115"
+ },
+ {
+  "intent": "explain",
+  "concept": "pooling",
+  "text": "What does a max-pooling layer actually do?",
+  "paraphrase_of": "Explain what max pooling does.",
+  "id": "t116"
+ },
+ {
+  "intent": "explain",
+  "concept": "conv",
+  "text": "Can you explain how the convolution operation works in CNNs?",
+  "paraphrase_of": "I don't understand how convolution works in a CNN.",
+  "id": "t117"
+ },
+ {
+  "intent": "explain",
+  "concept": "backprop",
+  "text": "How does gradient descent change a weight at each step?",
+  "paraphrase_of": "Explain how gradient descent updates the weights.",
+  "id": "t118"
+ },
+ {
+  "intent": "doubt",
+  "concept": "conv",
+  "misconception": "m_out_nk",
+  "text": "I got 2x2 for a 5x5 image with a 3x3 kernel. Why is the answer 3x3?",
+  "paraphrase_of": "Why is the output of a 5x5 input with a 3x3 filter 3x3 and not 2x2?",
+  "id": "t119"
+ },
+ {
+  "intent": "doubt",
+  "concept": "attention",
+  "misconception": "m_attn_linear_cost",
+  "text": "Does self-attention cost grow linearly with sequence length?",
+  "paraphrase_of": "If I double the sequence length, does attention cost just double?",
+  "id": "t120"
+ },
+ {
+  "intent": "explain",
+  "concept": "transformer",
+  "text": "Why do Transformers need positional encodings?",
+  "paraphrase_of": "Explain positional encoding in Transformers.",
+  "id": "t121"
+ }
+]

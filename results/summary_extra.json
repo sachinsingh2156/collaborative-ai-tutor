@@ -1,0 +1,45 @@
+{
+ "pairwise_vs_fmalf": {
+  "B1-Single-L": {
+   "fmalf_only": 5,
+   "other_only": 6,
+   "both": 105,
+   "neither": 6
+  },
+  "B2-MAS-L": {
+   "fmalf_only": 3,
+   "other_only": 5,
+   "both": 107,
+   "neither": 7
+  },
+  "B1-Single-S": {
+   "fmalf_only": 10,
+   "other_only": 6,
+   "both": 100,
+   "neither": 6
+  }
+ },
+ "cache": {
+  "hits": 6,
+  "hit_success": 1.0,
+  "eligible": 72
+ },
+ "judge_agreement": {
+  "n": 160,
+  "success_agreement": 0.9125,
+  "quality_spearman": 0.6218192583967627,
+  "secondary_success_by_system": {
+   "B1-Single-L": 1.0,
+   "B1-Single-S": 0.975,
+   "B2-MAS-L": 0.85,
+   "F-MALF": 0.975
+  },
+  "primary_success_same_items": {
+   "B1-Single-L": 0.975,
+   "B1-Single-S": 0.925,
+   "B2-MAS-L": 1.0,
+   "F-MALF": 0.95
+  }
+ },
+ "index_build_s": 0.4069872498512268
+}

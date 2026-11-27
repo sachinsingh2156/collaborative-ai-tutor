@@ -1,0 +1,71 @@
+{
+ "index_build_s": 0.4069872498512268,
+ "F-MALF": {
+  "wall_s": 256.4681139579043,
+  "resident_bytes": 4119267899,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-noCache": {
+  "wall_s": 279.1372253750451,
+  "resident_bytes": 4119267899,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-noRAG": {
+  "wall_s": 186.8359893746674,
+  "resident_bytes": 4119267899,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-homog3B": {
+  "wall_s": 272.0325794997625,
+  "resident_bytes": 2764811795,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-allAgents": {
+  "wall_s": 899.2569707087241,
+  "resident_bytes": 4119267899,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "B1-Single-S": {
+  "wall_s": 243.8785950411111,
+  "resident_bytes": 2764811795,
+  "models": [
+   "qwen2.5:3b",
+   "nomic-embed-text"
+  ]
+ },
+ "B1-Single-L": {
+  "wall_s": 379.39692566590384,
+  "resident_bytes": 19640950454,
+  "models": [
+   "qwen3:30b-a3b",
+   "nomic-embed-text"
+  ]
+ },
+ "B2-MAS-L": {
+  "wall_s": 2244.663825541269,
+  "resident_bytes": 19640950454,
+  "models": [
+   "qwen3:30b-a3b",
+   "nomic-embed-text"
+  ]
+ }
+}

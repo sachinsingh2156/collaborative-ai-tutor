@@ -1,0 +1,158 @@
+             system  turns  success_rate    success_ci  quality  factual_error_rate  llm_calls_per_turn  tokens_per_turn  compute_s_per_turn      compute_ci  latency_p50  latency_p95  gflops_per_turn  resident_gb  cache_hit_rate  cost_per_success_s  efficiency_ratio
+0       B1-Single-L    122         0.910  [0.86, 0.96]    0.896               0.008               1.000          550.557               3.096    [2.94, 3.26]        2.971        4.508         3476.825       19.641           0.000               3.403             1.000
+1          B2-MAS-L    122         0.918  [0.87, 0.96]    0.857               0.000               6.000         3817.828              18.348  [17.16, 19.68]       18.045       30.074        25040.810       19.641           0.000              19.986             0.161
+2       B1-Single-S    122         0.869  [0.80, 0.93]    0.837               0.033               1.000          540.328               1.987    [1.83, 2.17]        1.768        3.246         3192.786        2.765           0.000               2.287             1.456
+3            F-MALF    122         0.902  [0.84, 0.95]    0.884               0.000               0.705          266.172               2.091    [1.69, 2.55]        1.570        6.257         1427.763        4.119           0.049               2.319             1.460
+4    F-MALF-noCache    122         0.893  [0.84, 0.94]    0.882               0.000               0.754          282.336               2.277    [1.83, 2.79]        1.752        6.919         1527.656        4.119           0.000               2.549             1.338
+5      F-MALF-noRAG    122         0.836  [0.76, 0.90]    0.841               0.041               0.705          173.074               1.521    [1.24, 1.82]        1.223        4.141          873.658        4.119           0.049               1.819             1.911
+6    F-MALF-homog3B    122         0.795  [0.72, 0.86]    0.812               0.041               0.951          443.721               2.218    [2.01, 2.44]        2.082        4.166         2595.758        2.765           0.049               2.790             1.265
+7  F-MALF-allAgents    122         0.795  [0.72, 0.86]    0.801               0.066               3.016         1471.139               7.345    [6.88, 7.79]        7.470       11.035         8874.460        4.119           0.049               9.239             0.377
+intent            doubt  evaluate  explain  next  quiz
+system                                                
+B1-Single-L         1.0      1.00     0.93  0.42   0.9
+B2-MAS-L            1.0      1.00     1.00  0.25   0.9
+B1-Single-S         0.9      0.89     1.00  0.33   0.8
+F-MALF              1.0      1.00     0.88  0.42   1.0
+F-MALF-noCache      1.0      1.00     0.86  0.42   1.0
+F-MALF-noRAG        0.9      0.96     0.79  0.42   1.0
+F-MALF-homog3B      1.0      0.79     0.86  0.08   0.8
+F-MALF-allAgents    0.9      0.82     0.93  0.33   0.4
+{
+ "pairwise_vs_fmalf": {
+  "B1-Single-L": {
+   "fmalf_only": 5,
+   "other_only": 6,
+   "both": 105,
+   "neither": 6
+  },
+  "B2-MAS-L": {
+   "fmalf_only": 3,
+   "other_only": 5,
+   "both": 107,
+   "neither": 7
+  },
+  "B1-Single-S": {
+   "fmalf_only": 10,
+   "other_only": 6,
+   "both": 100,
+   "neither": 6
+  }
+ },
+ "cache": {
+  "hits": 6,
+  "hit_success": 1.0,
+  "eligible": 72
+ },
+ "judge_agreement": {
+  "n": 160,
+  "success_agreement": 0.9125,
+  "quality_spearman": 0.6218192583967627,
+  "secondary_success_by_system": {
+   "B1-Single-L": 1.0,
+   "B1-Single-S": 0.975,
+   "B2-MAS-L": 0.85,
+   "F-MALF": 0.975
+  },
+  "primary_success_same_items": {
+   "B1-Single-L": 0.975,
+   "B1-Single-S": 0.925,
+   "B2-MAS-L": 1.0,
+   "F-MALF": 0.95
+  }
+ },
+ "index_build_s": 0.4069872498512268
+}
+{
+ "BKT": {
+  "mastery_gain": 0.13272759166666667,
+  "mastery_gain_sd": 0.04950124606821712,
+  "new_concepts_mastered": 1.9666666666666666,
+  "compute_s_per_student": 0,
+  "gain_advanced": 0.12967471428571428,
+  "gain_novice": 0.13985097222222223,
+  "n_advanced": 21
+ },
+ "BKT-noTransit": {
+  "mastery_gain": 0.12949735125,
+  "mastery_gain_sd": 0.0444064782150655,
+  "new_concepts_mastered": 1.7333333333333334,
+  "compute_s_per_student": 0,
+  "gain_advanced": 0.13427459047619048,
+  "gain_novice": 0.11835045972222223,
+  "n_advanced": 21
+ },
+ "BKT-skip": {
+  "mastery_gain": 0.14212375,
+  "mastery_gain_sd": 0.059560378621718806,
+  "new_concepts_mastered": 2.4,
+  "compute_s_per_student": 0,
+  "gain_advanced": 0.1367547619047619,
+  "gain_novice": 0.15465138888888888,
+  "n_advanced": 21
+ },
+ "random": {
+  "mastery_gain": 0.08396837500000001,
+  "mastery_gain_sd": 0.03967397122320618,
+  "new_concepts_mastered": 1.1666666666666667,
+  "compute_s_per_student": 0,
+  "gain_advanced": 0.08307261904761905,
+  "gain_novice": 0.08605847222222224,
+  "n_advanced": 21
+ },
+ "syllabus": {
+  "mastery_gain": 0.1613125,
+  "mastery_gain_sd": 0.043483590654981565,
+  "new_concepts_mastered": 2.8333333333333335,
+  "compute_s_per_student": 0,
+  "gain_advanced": 0.14077380952380952,
+  "gain_novice": 0.20923611111111112,
+  "n_advanced": 21
+ },
+ "LLM-3B": {
+  "mastery_gain": 0.091317025,
+  "mastery_gain_sd": 0.03955423654403743,
+  "new_concepts_mastered": 1.2333333333333334,
+  "compute_s_per_student": 16.8041721208,
+  "gain_advanced": 0.09052307142857142,
+  "gain_novice": 0.09316958333333333,
+  "n_advanced": 21
+ },
+ "LLM-30B-A3B": {
+  "mastery_gain": 0.08863685166666667,
+  "mastery_gain_sd": 0.037658339255755575,
+  "new_concepts_mastered": 1.1666666666666667,
+  "compute_s_per_student": 120.76059819873333,
+  "gain_advanced": 0.08537666904761905,
+  "gain_novice": 0.09624394444444445,
+  "n_advanced": 21
+ }
+}
+{
+ "BKT": {
+  "weak_f1": 0.8386374736374737,
+  "next_hit": 0.8333333333333334,
+  "n_with_frontier": 30,
+  "compute_s_per_diag": 0
+ },
+ "LLM-3B": {
+  "weak_f1": 0.824997964997965,
+  "next_hit": 0.5333333333333333,
+  "n_with_frontier": 30,
+  "compute_s_per_diag": 1.5990388278666667
+ },
+ "LLM-30B-A3B": {
+  "weak_f1": 0.8631964331964331,
+  "next_hit": 0.6666666666666666,
+  "n_with_frontier": 30,
+  "compute_s_per_diag": 3.5047526221
+ }
+}
+           system  concurrency  turns  wall_s  throughput_tpm  p50_s  p95_s
+0     B1-Single-L            1     32   61.44           31.25   1.33   7.83
+1     B1-Single-L            2     32   42.08           45.63   2.60   3.06
+2     B1-Single-L            4     32   39.42           48.71   4.79   5.73
+3     B1-Single-L            8     32   84.58           22.70  20.86  24.53
+4  F-MALF-noCache            1     32   83.02           23.13   2.41   6.60
+5  F-MALF-noCache            2     32   87.99           21.82   4.80  11.03
+6  F-MALF-noCache            4     32   45.47           42.23   5.84  10.65
+7  F-MALF-noCache            8     32   29.16           65.84   7.00  11.64

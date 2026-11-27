@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmalf"
+version = "0.1.0"
+description = "F-MALF: Frugal Multi-Agent Learning Framework for collaborative tutoring"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Sachin Singh" },
+]
+keywords = [
+  "multi-agent-systems",
+  "frugal-ai",
+  "intelligent-tutoring",
+  "bayesian-knowledge-tracing",
+  "ollama",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "psutil>=5.9",
+  "requests>=2.31",
+  "scikit-learn>=1.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["fmalf*"]
+
+[tool.setuptools.package-data]
+fmalf = ["py.typed"]

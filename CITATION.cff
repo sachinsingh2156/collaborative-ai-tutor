@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "F-MALF: Frugal Multi-Agent Learning Framework"
+authors:
+  - family-names: Singh
+    given-names: Sachin
+version: 0.1.0
+date-released: "2026-11-28"
+license: MIT
+abstract: >-
+  Research prototype comparing frugal multi-agent tutoring systems against
+  single-LLM and conventional multi-agent baselines. All experiments run
+  locally via Ollama.
+keywords:
+  - multi-agent systems
+  - frugal AI
+  - intelligent tutoring systems
+  - Bayesian knowledge tracing
