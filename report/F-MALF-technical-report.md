@@ -2,7 +2,7 @@
 
 *Technical report. A tutoring system built from two small language models, an answer key and a Bayesian student model matched the learning-task success of a 30-billion-parameter tutor, using a fifth of the memory and a third less GPU time, on a single laptop.*
 
-Sachin Singh · 2 December 2026
+Sachin Singh, Indian Institute of Technology Jodhpur
 
 ---
 
