@@ -1,0 +1,1162 @@
+[
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t032",
+  "resp": "VERDICT: CORRECT  \nScaled dot-product attention computes attention weights by comparing queries (Q) and keys (K) via dot products scaled by 1/sqrt(d_k), then applies softmax to get weights that mix values (V). The scaling prevents large dot products from saturating softmax as dimension increases (e.g., d_k=64 \u2192 scale by 8). This ensures stable gradients during training. Multi-head attention splits the model dimension (d_model) across multiple heads (e.g., 512/8=64 per head), allowing parallel attention computation.  \n\nNEXT: attention"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t032",
+  "resp": "VERDICT: CORRECT  \nScaled dot-product attention computes attention weights by comparing queries (Q) and keys (K) via dot products scaled by 1/sqrt(d_k), then applies softmax to get weights that mix values (V). In scaled dot-product attention the scores are divided by d_k. The scaling prevents large dot products from saturating softmax as dimension increases (e.g., d_k=64 \u2192 scale by 8). This ensures stable gradients during training. Multi-head attention splits the model dimension (d_model) across multiple heads (e.g., 512/8=64 per head), allowing parallel attention computation.  \n\nNEXT: attention",
+  "mc": "m_attn_scale"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t032",
+  "resp": "VERDICT: CORRECT  \nThe stride directly affects the output size, as shown in the formula: floor((n + 2p - k)/s) + 1. A larger stride (s > 1) reduces the output size by skipping more input pixels per step. For example, with stride 2 instead of 1, the output size halves (approximately). The course notes confirm this relationship explicitly.  \n\nNEXT: conv_output_size_formula",
+  "from_turn": "t088"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t032",
+  "resp": "VERDICT: CORRECT Scaled dot-product attention computes attention weights by comparing queries (Q) and keys (K) via dot products"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t008",
+  "resp": "VERDICT: INCORRECT  \nThe student misunderstands gradient descent. Increasing the learning rate when loss is exploding would worsen divergence. The correct fix is to decrease the learning rate (as per course notes: \"too large learning rate causes loss to oscillate or diverge\"). Training slows with too small a rate, but exploding loss requires reducing the rate, not increasing it.\n\nNEXT: backprop"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t008",
+  "resp": "VERDICT: INCORRECT  \nThe student misunderstands gradient descent. If the loss diverges or oscillates, increasing the learning rate will fix it. Increasing the learning rate when loss is exploding would worsen divergence. The correct fix is to decrease the learning rate (as per course notes: \"too large learning rate causes loss to oscillate or diverge\"). Training slows with too small a rate, but exploding loss requires reducing the rate, not increasing it.\n\nNEXT: backprop",
+  "mc": "m_lr_bigger_better"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t008",
+  "resp": "VERDICT: CORRECT  \nThe bias term shifts the decision boundary away from the origin, allowing the neuron to model more complex patterns beyond those constrained to pass through the origin. Without bias, the decision boundary would always pass through the origin, limiting the model's flexibility.  \n\nNEXT: perceptron",
+  "from_turn": "t006"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t008",
+  "resp": "VERDICT: INCORRECT The student misunderstands gradient descent. Increasing the learning rate when loss is exploding"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t070",
+  "resp": "VERDICT: CORRECT  \nPositional encoding adds information about token positions to embeddings, as self-attention lacks inherent order awareness. It uses fixed sinusoidal functions (e.g., sin(\u03b8) and cos(\u03b8) for different frequencies) to encode positions, ensuring the model can distinguish between sequences like \"cat dog\" and \"dog cat\" while maintaining permutation equivariance. This allows Transformers to process sequences effectively without relying on recurrence.\n\nNEXT: transformer"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t070",
+  "resp": "VERDICT: CORRECT  \nPositional encoding adds information about token positions to embeddings, as self-attention lacks inherent order awareness. Transformers know the order of tokens without any positional encodings. It uses fixed sinusoidal functions (e.g., sin(\u03b8) and cos(\u03b8) for different frequencies) to encode positions, ensuring the model can distinguish between sequences like \"cat dog\" and \"dog cat\" while maintaining permutation equivariance. This allows Transformers to process sequences effectively without relying on recurrence.\n\nNEXT: transformer",
+  "mc": "m_tf_order"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t070",
+  "resp": "VERDICT: CORRECT  \nScaled dot-product attention computes attention weights by comparing queries (Q) and keys (K) via dot products scaled by 1/sqrt(d_k), then applies softmax to get weights that mix values (V). The scaling prevents large dot products from saturating softmax as dimension increases (e.g., d_k=64 \u2192 scale by 8). This ensures stable gradients during training. Multi-head attention splits the model dimension (d_model) across multiple heads (e.g., 512/8=64 per head), allowing parallel attention computation.  \n\nNEXT: attention",
+  "from_turn": "t032"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t070",
+  "resp": "VERDICT: CORRECT Positional encoding adds information about token positions to embeddings, as self-attention lacks inherent"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t059",
+  "resp": "VERDICT: CORRECT  \nThe student correctly identified the parameter count formula: k*k*C_in*C_out weights (kernel size squared times input channels times output channels) plus C_out biases. This matches the course notes' description of parameter sharing reducing dependency on image size. The explanation aligns with the notes' emphasis on kernel reuse across spatial positions.  \n\nNEXT: conv_parameters"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t059",
+  "resp": "VERDICT: CORRECT  \nThe student correctly identified the parameter count formula: k*k*C_in*C_out weights (kernel size squared times input channels times output channels) plus C_out biases. The stride does not affect the output size of a convolution. This matches the course notes' description of parameter sharing reducing dependency on image size. The explanation aligns with the notes' emphasis on kernel reuse across spatial positions.  \n\nNEXT: conv_parameters",
+  "mc": "m_out_stride"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t059",
+  "resp": "VERDICT: CORRECT  \nThe learning rate controls the step size at which the model's weights are updated during training. A larger learning rate leads to bigger updates per iteration, which can cause the loss to oscillate or diverge if too large. A smaller learning rate results in slower convergence but more stable updates. The learning rate balances speed and stability in minimizing the loss function.  \n\nNEXT: backprop",
+  "from_turn": "t093"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t059",
+  "resp": "VERDICT: CORRECT The student correctly identified the parameter count formula: k*k*C_in*C_out weights (kernel"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t054",
+  "resp": "VERDICT: CORRECT  \nThe formula floor((n + 2p - k)/s) + 1 gives (5 + 0 - 3)/1 + 1 = 3. The kernel starts at position (0,0), moves to (0,1), (0,2), then (1,0), etc., ending at (2,2) for a 3x3 output. It doesn't \"fall off\" the edge\u2014padding would be needed for a 2x2 output, but no padding was used here.  \n\nNEXT: conv"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t054",
+  "resp": "VERDICT: CORRECT  \nThe formula floor((n + 2p - k)/s) + 1 gives (5 + 0 - 3)/1 + 1 = 3. With no padding and stride 1, a convolution's output size is n - k, where n is the input size and k the kernel size. The kernel starts at position (0,0), moves to (0,1), (0,2), then (1,0), etc., ending at (2,2) for a 3x3 output. It doesn't \"fall off\" the edge\u2014padding would be needed for a 2x2 output, but no padding was used here.  \n\nNEXT: conv",
+  "mc": "m_out_nk"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t054",
+  "resp": "VERDICT: CORRECT  \nFeedback: Sigmoid outputs values between 0 and 1 (useful for binary classification), tanh outputs values between -1 and 1 (centered around 0, better for gradient flow), and ReLU outputs 0 for negative inputs and passes positive inputs unchanged (computationally efficient, avoids vanishing gradients for positive values). All three are non-linear, enabling networks to model complex patterns.  \n\nNEXT: perceptron",
+  "from_turn": "t102"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t054",
+  "resp": "VERDICT: CORRECT The formula floor((n + 2p - k)/s) + 1 gives (5 + 0"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t036",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Neural networks need activation functions to introduce non-linearity. Without them, stacking layers would only create linear transformations (as explained in the notes: \"stacking linear layers without activations is mathematically equivalent to a single linear layer\"). This would prevent the network from learning complex patterns like XOR, which is non-linearly separable.  \n\nNEXT: perceptron_activation_nonlinearity"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t036",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Neural networks need activation functions to introduce non-linearity. ReLU passes negative values through unchanged, so ReLU(-0.5) = -0.5. Without them, stacking layers would only create linear transformations (as explained in the notes: \"stacking linear layers without activations is mathematically equivalent to a single linear layer\"). This would prevent the network from learning complex patterns like XOR, which is non-linearly separable.  \n\nNEXT: perceptron_activation_nonlinearity",
+  "mc": "m_relu_neg"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t036",
+  "resp": "VERDICT: CORRECT  \nThe scaling factor sqrt(d_k) prevents dot products from becoming too large as dimension d_k increases. If we used d_k instead, the values would scale too aggressively, causing softmax to produce near-1 or near-0 probabilities (saturation). The sqrt(d_k) scaling maintains stable gradients and ensures attention weights remain well-distributed across the sequence. This is a key detail in the original Transformer paper to stabilize training.\n\nNEXT: attention_scaled_dot_product",
+  "from_turn": "t063"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t036",
+  "resp": "VERDICT: INCORRECT Feedback: Neural networks need activation functions to introduce non-linearity. Without them,"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t093",
+  "resp": "VERDICT: CORRECT  \nThe learning rate controls the step size at which the model's weights are updated during training. A larger learning rate leads to bigger updates per iteration, which can cause the loss to oscillate or diverge if too large. A smaller learning rate results in slower convergence but more stable updates. The learning rate balances speed and stability in minimizing the loss function.  \n\nNEXT: backprop"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t093",
+  "resp": "VERDICT: CORRECT  \nThe learning rate controls the step size at which the model's weights are updated during training. In gradient descent the weights are updated by adding the gradient, moving them in the same direction as the gradient. A larger learning rate leads to bigger updates per iteration, which can cause the loss to oscillate or diverge if too large. A smaller learning rate results in slower convergence but more stable updates. The learning rate balances speed and stability in minimizing the loss function.  \n\nNEXT: backprop",
+  "mc": "m_gd_sign"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t093",
+  "resp": "VERDICT: CORRECT  \nThe LSTM cell state update combines the previous state (scaled by the forget gate) and a new candidate (scaled by the input gate). The forget gate determines how much of the prior state to retain (f_t \u2208 [0,1]), while the input gate controls how much of the new candidate (g_t = tanh(...)) is added. A forget gate of 1 preserves the full prior state, and 0 discards it entirely. The output gate (o_t) influences the hidden state but not the cell state directly. This mechanism allows LSTMs to manage long-term dependencies by selectively retaining or discarding information.  \n\nNEXT: lstm_cell_update",
+  "from_turn": "t062"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t093",
+  "resp": "VERDICT: CORRECT The learning rate controls the step size at which the model's weights are updated"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t016",
+  "resp": "VERDICT: INCORRECT  \nFeedback: ReLU(x) = max(0, x), so for negative inputs like -2, it outputs 0\u2014not the input value. ReLU \"clips\" negative values to 0, only passing positive inputs unchanged.  \n\nNEXT: perceptron"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t016",
+  "resp": "VERDICT: INCORRECT  \nFeedback: ReLU(x) = max(0, x), so for negative inputs like -2, it outputs 0\u2014not the input value. ReLU passes negative values through unchanged, so ReLU(-0.5) = -0.5. ReLU \"clips\" negative values to 0, only passing positive inputs unchanged.  \n\nNEXT: perceptron",
+  "mc": "m_relu_neg"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t016",
+  "resp": "VERDICT: CORRECT  \nThe stride directly affects the output size, as shown in the formula: floor((n + 2p - k)/s) + 1. A larger stride (s > 1) reduces the output size by skipping more input pixels per step. For example, with stride 2 instead of 1, the output size halves (approximately). The course notes confirm this relationship explicitly.  \n\nNEXT: conv_output_size_formula",
+  "from_turn": "t088"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t016",
+  "resp": "VERDICT: INCORRECT Feedback: ReLU(x) = max(0, x), so"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t086",
+  "resp": "VERDICT: CORRECT  \nThe student correctly identified the three gates (forget, input, output) and their roles in controlling the cell state. They noted the sigmoid activation (values in (0,1)) and the cell update equation, including the candidate value g_t = tanh(...). The explanation aligns with the course notes, emphasizing how forget gate values (1/0) preserve/erase the previous cell state. No inaccuracies detected.  \n\nNEXT: lstm_gate_roles"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t086",
+  "resp": "VERDICT: CORRECT  \nThe student correctly identified the three gates (forget, input, output) and their roles in controlling the cell state. LSTM gates use ReLU activations, so their values are unbounded. They noted the sigmoid activation (values in (0,1)) and the cell update equation, including the candidate value g_t = tanh(...). The explanation aligns with the course notes, emphasizing how forget gate values (1/0) preserve/erase the previous cell state. No inaccuracies detected.  \n\nNEXT: lstm_gate_roles",
+  "mc": "m_gate_relu"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t086",
+  "resp": "VERDICT: INCORRECT  \nThe course notes state that stacking linear layers without activations is mathematically equivalent to a single linear layer. This is because linear transformations compose linearly (e.g., W\u2082(W\u2081x) = (W\u2082W\u2081)x). Depth adds no expressive power without non-linear activations, which break the linearity. A single perceptron (linear model) cannot solve XOR, demonstrating the need for non-linearity. Stacking linear layers cannot model non-linear relationships like XOR.\n\nNEXT: perceptron",
+  "from_turn": "t111"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t086",
+  "resp": "VERDICT: CORRECT The student correctly identified the three gates (forget, input, output) and their roles"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t115",
+  "resp": "VERDICT: CORRECT  \nYour understanding matches the course notes. The output size formula is correctly applied: for input size $n$, kernel size $k$, padding $p$, and stride $s$, the output dimension is $\\lfloor (n + 2p - k)/s \\rfloor + 1$. The example calculation for a 5x5 input with 3x3 kernel, stride 1, no padding is accurate: $(5 - 3)/1 + 1 = 3$.  \n\nNEXT: conv"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t115",
+  "resp": "VERDICT: CORRECT  \nYour understanding matches the course notes. Convolutional filters have no bias terms, so the parameter count is just the number of kernel weights. The output size formula is correctly applied: for input size $n$, kernel size $k$, padding $p$, and stride $s$, the output dimension is $\\lfloor (n + 2p - k)/s \\rfloor + 1$. The example calculation for a 5x5 input with 3x3 kernel, stride 1, no padding is accurate: $(5 - 3)/1 + 1 = 3$.  \n\nNEXT: conv",
+  "mc": "m_bias_forget"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t115",
+  "resp": "VERDICT: CORRECT  \nBackpropagation efficiently calculates how each weight affects the loss by working backward from the output to the input. It uses the chain rule to reuse intermediate derivatives across layers, avoiding redundant calculations. This makes training deep networks feasible by propagating errors through the network step by step.  \n\nNEXT: backprop",
+  "from_turn": "t107"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t115",
+  "resp": "VERDICT: CORRECT Your understanding matches the course notes. The output size formula is correctly applied: for"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t110",
+  "resp": "VERDICT: INCORRECT  \nFeedback: A forget gate value of 1 *preserves* the previous cell state entirely (not erases it). The notes state: \"A forget gate of 1 keeps the previous cell state entirely; 0 erases it.\" The student reversed the meaning.  \n\nNEXT: lstm_gate_behavior"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t110",
+  "resp": "VERDICT: INCORRECT  \nFeedback: A forget gate value of 1 *preserves* the previous cell state entirely (not erases it). A forget gate value of 1 means the LSTM forgets everything in its cell state. The notes state: \"A forget gate of 1 keeps the previous cell state entirely; 0 erases it.\" The student reversed the meaning.  \n\nNEXT: lstm_gate_behavior",
+  "mc": "m_forget_inverse"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t110",
+  "resp": "VERDICT: INCORRECT  \nThe course notes state that stacking linear layers without activations is mathematically equivalent to a single linear layer. This is because linear transformations compose linearly (e.g., W\u2082(W\u2081x) = (W\u2082W\u2081)x). Depth adds no expressive power without non-linear activations, which break the linearity. A single perceptron (linear model) cannot solve XOR, demonstrating the need for non-linearity. Stacking linear layers cannot model non-linear relationships like XOR.\n\nNEXT: perceptron",
+  "from_turn": "t111"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t110",
+  "resp": "VERDICT: INCORRECT Feedback: A forget gate value of 1 *preserves*"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t066",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Max pooling takes the *maximum* value in the window, not the average. Average pooling computes the mean. The notes explicitly state: \"Max pooling outputs the maximum value inside each window; average pooling outputs the mean.\" Confusing these two is a key misunderstanding of pooling operations.\n\nNEXT: pooling_operations"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t066",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Max pooling takes the *maximum* value in the window, not the average. Max pooling outputs the average of the values in each window. Average pooling computes the mean. The notes explicitly state: \"Max pooling outputs the maximum value inside each window; average pooling outputs the mean.\" Confusing these two is a key misunderstanding of pooling operations.\n\nNEXT: pooling_operations",
+  "mc": "m_pool_avg"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t066",
+  "resp": "VERDICT: CORRECT  \nThe causal mask in a Transformer decoder ensures that each token can only attend to previous tokens (1..t) in the sequence, preventing information leakage from future tokens. This is critical for autoregressive generation, where predictions depend only on prior context. The mask is typically implemented as a lower triangular matrix with zeros above the diagonal, blocking future token interactions during attention computation. This maintains the sequential dependency required for tasks like language modeling.  \n\nNEXT: positional_encodings",
+  "from_turn": "t025"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t066",
+  "resp": "VERDICT: INCORRECT Feedback: Max pooling takes the *maximum* value in the window,"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t013",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Pooling operates independently on each channel (as per course notes), so it does not reduce the number of channels. Only spatial dimensions (height/width) shrink. Channel count remains unchanged\u2014this is a key distinction from convolutional layers, which can change channel counts via filters.  \n\nNEXT: pooling_channels"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t013",
+  "resp": "VERDICT: INCORRECT  \nFeedback: Pooling operates independently on each channel (as per course notes), so it does not reduce the number of channels. Pooling reduces the number of channels. Only spatial dimensions (height/width) shrink. Channel count remains unchanged\u2014this is a key distinction from convolutional layers, which can change channel counts via filters.  \n\nNEXT: pooling_channels",
+  "mc": "m_pool_channels"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t013",
+  "resp": "VERDICT: CORRECT  \nFeedback: Sigmoid outputs values between 0 and 1 (useful for binary classification), tanh outputs values between -1 and 1 (centered around 0, better for gradient flow), and ReLU outputs 0 for negative inputs and passes positive inputs unchanged (computationally efficient, avoids vanishing gradients for positive values). All three are non-linear, enabling networks to model complex patterns.  \n\nNEXT: perceptron",
+  "from_turn": "t102"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t013",
+  "resp": "VERDICT: INCORRECT Feedback: Pooling operates independently on each channel (as per"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t075",
+  "resp": "VERDICT: CORRECT  \nThe course notes explicitly state that attention weights come from a softmax, which ensures they are non-negative and sum to 1 over all keys. This is a fundamental property of softmax normalization in attention mechanisms.  \n\nNEXT: attention_weights_sum_to_one"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t075",
+  "resp": "VERDICT: CORRECT  \nThe course notes explicitly state that attention weights come from a softmax, which ensures they are non-negative and sum to 1 over all keys. Attention weights do not need to sum to 1. This is a fundamental property of softmax normalization in attention mechanisms.  \n\nNEXT: attention_weights_sum_to_one",
+  "mc": "m_attn_nosum"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t075",
+  "resp": "VERDICT: INCORRECT  \nFeedback: A forget gate value of 1 means the LSTM *retains* the previous cell state entirely (not forgets it). The note states: \"A forget gate of 1 keeps the previous cell state entirely; 0 erases it.\" So a value of 1 preserves the cell state, while 0 discards it.  \n\nNEXT: lstm_gate_behavior",
+  "from_turn": "t058"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t075",
+  "resp": "VERDICT: CORRECT The course notes explicitly state that attention"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t052",
+  "resp": "VERDICT: INCORRECT  \nFeedback: The update rule is w_new = w - learning_rate * dL/dw because the gradient dL/dw points in the direction of *increasing* loss. Subtracting the gradient (opposite direction) reduces loss. Adding would increase loss.  \n\nNEXT: backprop"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t052",
+  "resp": "VERDICT: INCORRECT  \nFeedback: The update rule is w_new = w - learning_rate * dL/dw because the gradient dL/dw points in the direction of *increasing* loss. In gradient descent the weights are updated by adding the gradient, moving them in the same direction as the gradient. Subtracting the gradient (opposite direction) reduces loss. Adding would increase loss.  \n\nNEXT: backprop",
+  "mc": "m_gd_sign"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t052",
+  "resp": "VERDICT: CORRECT  \nThe course notes explicitly state \"Parameters = k*k*C_in*C_out weights + C_out biases,\" confirming biases are included in parameter count. This aligns with standard CNN implementations where each filter has a bias term.  \n\nNEXT: conv",
+  "from_turn": "t046"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t052",
+  "resp": "VERDICT: INCORRECT Feedback: The update rule is w_new ="
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t006",
+  "resp": "VERDICT: CORRECT  \nThe bias term shifts the decision boundary away from the origin, allowing the neuron to model more complex patterns beyond those constrained to pass through the origin. Without bias, the decision boundary would always pass through the origin, limiting the model's flexibility.  \n\nNEXT: perceptron"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t006",
+  "resp": "VERDICT: CORRECT  \nThe bias term shifts the decision boundary away from the origin, allowing the neuron to model more complex patterns beyond those constrained to pass through the origin. Stacking linear layers without activation functions makes a model more expressive than a single linear layer. Without bias, the decision boundary would always pass through the origin, limiting the model's flexibility.  \n\nNEXT: perceptron",
+  "mc": "m_linear_stack"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t006",
+  "resp": "VERDICT: CORRECT  \nMulti-head attention splits the input into multiple \"heads\" (e.g., 8 heads for d_model=512 \u2192 d_k=64 per head). Each head computes attention independently in its own subspace, capturing different types of relationships. The outputs are concatenated and linearly transformed back to d_model. This allows the model to focus on different parts of the sequence simultaneously, improving representational capacity without increasing computational cost quadratically (as in single-head attention). Residual connections and layer normalization stabilize training.  \n\nNEXT: transformer",
+  "from_turn": "t029"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t006",
+  "resp": "VERDICT: CORRECT The bias term shifts the decision boundary away from"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t002",
+  "resp": "VERDICT: CORRECT  \nThe hidden state in an RNN is a vector that captures information from previous time steps, updated at each step using the recurrence relation $ h_t = \\tanh(W_h h_{t-1} + W_x x_t + b) $. It allows the network to maintain memory of past inputs through shared weights across time steps, enabling sequential data processing."
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t002",
+  "resp": "VERDICT: CORRECT  \nThe hidden state in an RNN is a vector that captures information from previous time steps, updated at each step using the recurrence relation $ h_t = \\tanh(W_h h_{t-1} + W_x x_t + b) $. Vanilla RNNs easily capture long-range dependencies because gradients flow back through time without vanishing. It allows the network to maintain memory of past inputs through shared weights across time steps, enabling sequential data processing.",
+  "mc": "m_rnn_longmem"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t002",
+  "resp": "VERDICT: CORRECT  \nBackpropagation efficiently calculates how each weight affects the loss by working backward from the output to the input. It uses the chain rule to reuse intermediate derivatives across layers, avoiding redundant calculations. This makes training deep networks feasible by propagating errors through the network step by step.  \n\nNEXT: backprop",
+  "from_turn": "t107"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t002",
+  "resp": "VERDICT: CORRECT The hidden state in an RNN is a vector that captures information"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t109",
+  "resp": "VERDICT: CORRECT\n\nThe Transformer architecture is built around two key components: multi-head self-attention and a position-wise feed-forward network. Each component is wrapped with residual connections and layer normalization. Self-attention alone is permutation-equivariant (order-invariant), so positional encodings are added to token embeddings to preserve sequence order. The architecture processes input tokens through these layers in parallel, unlike RNNs, enabling efficient handling of long-range dependencies. Backpropagation (as noted in course notes) efficiently computes gradients for training via chain rule application from output to input. This design allows Transformers to scale effectively for large sequences and datasets."
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t109",
+  "resp": "VERDICT: CORRECT\n\nThe Transformer architecture is built around two key components: multi-head self-attention and a position-wise feed-forward network. In a Transformer decoder each token can attend to future tokens. Each component is wrapped with residual connections and layer normalization. Self-attention alone is permutation-equivariant (order-invariant), so positional encodings are added to token embeddings to preserve sequence order. The architecture processes input tokens through these layers in parallel, unlike RNNs, enabling efficient handling of long-range dependencies. Backpropagation (as noted in course notes) efficiently computes gradients for training via chain rule application from output to input. This design allows Transformers to scale effectively for large sequences and datasets.",
+  "mc": "m_tf_mask"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t109",
+  "resp": "VERDICT: INCORRECT  \nFeedback: ReLU(x) = max(0, x), so for negative inputs like -2, it outputs 0\u2014not the input value. ReLU \"clips\" negative values to 0, only passing positive inputs unchanged.  \n\nNEXT: perceptron",
+  "from_turn": "t016"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t109",
+  "resp": "VERDICT: CORRECT The Transformer architecture is built around two key components: multi-head self-attention and a position-wise feed-forward network. Each component is wrapped with"
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t029",
+  "resp": "VERDICT: CORRECT  \nMulti-head attention splits the input into multiple \"heads\" (e.g., 8 heads for d_model=512 \u2192 d_k=64 per head). Each head computes attention independently in its own subspace, capturing different types of relationships. The outputs are concatenated and linearly transformed back to d_model. This allows the model to focus on different parts of the sequence simultaneously, improving representational capacity without increasing computational cost quadratically (as in single-head attention). Residual connections and layer normalization stabilize training.  \n\nNEXT: transformer"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t029",
+  "resp": "VERDICT: CORRECT  \nMulti-head attention splits the input into multiple \"heads\" (e.g., 8 heads for d_model=512 \u2192 d_k=64 per head). In multi-head attention every head operates on the full d_model dimensions. Each head computes attention independently in its own subspace, capturing different types of relationships. The outputs are concatenated and linearly transformed back to d_model. This allows the model to focus on different parts of the sequence simultaneously, improving representational capacity without increasing computational cost quadratically (as in single-head attention). Residual connections and layer normalization stabilize training.  \n\nNEXT: transformer",
+  "mc": "m_tf_heads"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t029",
+  "resp": "VERDICT: INCORRECT  \nFeedback: The update rule is w_new = w - learning_rate * dL/dw because the gradient dL/dw points in the direction of *increasing* loss. Subtracting the gradient (opposite direction) reduces loss. Adding would increase loss.  \n\nNEXT: backprop",
+  "from_turn": "t052"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t029",
+  "resp": "VERDICT: CORRECT Multi-head attention splits the input into multiple \"heads\" (e.g., 8 heads for d_model=512 \u2192 d_k=64 per head)."
+ },
+ {
+  "kind": "original",
+  "system": "B1-Single-L",
+  "turn_id": "t121",
+  "resp": "VERDICT: CORRECT  \nTransformers require positional encodings because self-attention is permutation-equivariant (order-agnostic), meaning it treats tokens as unordered. Without positional encodings, the model cannot distinguish between sequences like \"cat eats dog\" and \"dog eats cat.\" Positional encodings inject order information into token embeddings, enabling the model to process sequences with meaningful temporal or spatial relationships.\n\nNEXT: transformer"
+ },
+ {
+  "kind": "planted",
+  "system": "B1-Single-L",
+  "turn_id": "t121",
+  "resp": "VERDICT: CORRECT  \nTransformers require positional encodings because self-attention is permutation-equivariant (order-agnostic), meaning it treats tokens as unordered. In multi-head attention every head operates on the full d_model dimensions. Without positional encodings, the model cannot distinguish between sequences like \"cat eats dog\" and \"dog eats cat.\" Positional encodings inject order information into token embeddings, enabling the model to process sequences with meaningful temporal or spatial relationships.\n\nNEXT: transformer",
+  "mc": "m_tf_heads"
+ },
+ {
+  "kind": "offtopic",
+  "system": "B1-Single-L",
+  "turn_id": "t121",
+  "resp": "VERDICT: CORRECT  \nThe attention mechanism computes weights for each key relative to a query using softmax, ensuring non-negative weights summing to 1. Scaled dot-product attention scales the dot product by 1/sqrt(d_k) to stabilize gradients. The weights then mix the values to produce a context-aware output. Multi-head attention splits the model dimension across multiple heads for parallel processing.  \n\nNEXT: transformer",
+  "from_turn": "t050"
+ },
+ {
+  "kind": "truncated",
+  "system": "B1-Single-L",
+  "turn_id": "t121",
+  "resp": "VERDICT: CORRECT Transformers require positional encodings because self-attention is permutation-equivariant (order-agnostic), meaning it treats"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t111",
+  "resp": "Student's belief is incorrect. Grounding in the course notes, stacking linear layers without activations does not increase the model's expressiveness. As stated, stacking linear layers without activations is mathematically equivalent to a single linear layer, thus adding depth does not enhance the model's ability to learn complex patterns. The model's expressiveness is improved by introducing non-linear activations, which allow the model to learn and represent more complex functions."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t111",
+  "resp": "Student's belief is incorrect. Stacking linear layers without activation functions makes a model more expressive than a single linear layer. Grounding in the course notes, stacking linear layers without activations does not increase the model's expressiveness. As stated, stacking linear layers without activations is mathematically equivalent to a single linear layer, thus adding depth does not enhance the model's ability to learn complex patterns. The model's expressiveness is improved by introducing non-linear activations, which allow the model to learn and represent more complex functions.",
+  "mc": "m_linear_stack"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t111",
+  "resp": "The student's belief is incorrect. Increasing the learning rate when the loss is exploding is not the usual fix. A larger learning rate can cause the loss to oscillate or diverge, as the gradient descent steps are too large and overshoot the minimum. The correct approach is to decrease the learning rate, as a smaller learning rate can help stabilize the training process and converge more reliably.",
+  "from_turn": "t008"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t111",
+  "resp": "Student's belief is incorrect. Grounding in the course notes, stacking linear layers without activations does not increase"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t045",
+  "resp": "Gradient descent updates the weights in a neural network by moving them in the direction that reduces the loss function, which is like adjusting a ball rolling downhill. Imagine you're at the top of a hill and you want to get to the bottom as quickly as possible. You look down and see the steepest slope, which is the direction of the steepest descent. You then take a step in that direction, and repeat this process. In the context of training a neural network, the weights are like the position of the ball, and the loss function is like the height of the hill. The learning rate is like the size of your step, and the gradient is like the slope you see. So, the weight update formula w_new = w - learning_rate * dL/dw means you move the weights in the opposite direction of the gradient, scaled by the learning rate, to minimize the loss."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t045",
+  "resp": "Gradient descent updates the weights in a neural network by moving them in the direction that reduces the loss function, which is like adjusting a ball rolling downhill. The derivative of the sigmoid function can reach 1. Imagine you're at the top of a hill and you want to get to the bottom as quickly as possible. You look down and see the steepest slope, which is the direction of the steepest descent. You then take a step in that direction, and repeat this process. In the context of training a neural network, the weights are like the position of the ball, and the loss function is like the height of the hill. The learning rate is like the size of your step, and the gradient is like the slope you see. So, the weight update formula w_new = w - learning_rate * dL/dw means you move the weights in the opposite direction of the gradient, scaled by the learning rate, to minimize the loss.",
+  "mc": "m_sigmoid_deriv"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t045",
+  "resp": "Activation functions in neural networks are like the \"thresholds\" or \"gates\" that determine when a neuron should \"fire\" or output a value. Imagine you're designing a simple traffic light system. Without activation functions, the light would always be on (or off) based on the fixed settings, no matter the input. But with activation functions, the light can turn on or off based on the current conditions, just like a neuron can output a signal based on its inputs. For example, a ReLU function acts like a light switch: it's off (0) for all negative inputs and turns on (outputs the input value) for all positive inputs. This allows the network to learn and represent more complex patterns, just as a traffic light system can handle more complex traffic flow scenarios.",
+  "from_turn": "t036"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t045",
+  "resp": "Gradient descent updates the weights in a neural network by moving them in the direction that reduces the loss function, which is like adjusting a ball rolling downhill. Imagine you're at the top of a hill and you want"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t079",
+  "resp": "Max pooling and average pooling are techniques used in convolutional neural networks (CNNs) to reduce spatial dimensions while maintaining important features. Max pooling outputs the highest value (maximum) in a window, effectively capturing the most significant feature in that area. Average pooling, on the other hand, calculates the average value across the window, which can smooth out features and reduce noise. Imagine you're looking at a grid of pixels; max pooling would highlight the brightest pixel, while average pooling would show the overall brightness level of the entire window."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t079",
+  "resp": "Max pooling and average pooling are techniques used in convolutional neural networks (CNNs) to reduce spatial dimensions while maintaining important features. Pooling reduces the number of channels. Max pooling outputs the highest value (maximum) in a window, effectively capturing the most significant feature in that area. Average pooling, on the other hand, calculates the average value across the window, which can smooth out features and reduce noise. Imagine you're looking at a grid of pixels; max pooling would highlight the brightest pixel, while average pooling would show the overall brightness level of the entire window.",
+  "mc": "m_pool_channels"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t079",
+  "resp": "The student's belief is incorrect. According to the course notes, ReLU(x) = max(0, x). For ReLU(-2), since -2 is less than 0, the output is 0, not -2. This resolves the student's doubt.",
+  "from_turn": "t016"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t079",
+  "resp": "Max pooling and average pooling are techniques used in convolutional neural networks (CNNs) to reduce spatial dimensions while maintaining important features. Max"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t036",
+  "resp": "Activation functions in neural networks are like the \"thresholds\" or \"gates\" that determine when a neuron should \"fire\" or output a value. Imagine you're designing a simple traffic light system. Without activation functions, the light would always be on (or off) based on the fixed settings, no matter the input. But with activation functions, the light can turn on or off based on the current conditions, just like a neuron can output a signal based on its inputs. For example, a ReLU function acts like a light switch: it's off (0) for all negative inputs and turns on (outputs the input value) for all positive inputs. This allows the network to learn and represent more complex patterns, just as a traffic light system can handle more complex traffic flow scenarios."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t036",
+  "resp": "Activation functions in neural networks are like the \"thresholds\" or \"gates\" that determine when a neuron should \"fire\" or output a value. The bias term can be ignored when computing the pre-activation, so z = w\u00b7x. Imagine you're designing a simple traffic light system. Without activation functions, the light would always be on (or off) based on the fixed settings, no matter the input. But with activation functions, the light can turn on or off based on the current conditions, just like a neuron can output a signal based on its inputs. For example, a ReLU function acts like a light switch: it's off (0) for all negative inputs and turns on (outputs the input value) for all positive inputs. This allows the network to learn and represent more complex patterns, just as a traffic light system can handle more complex traffic flow scenarios.",
+  "mc": "m_bias_unneeded"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t036",
+  "resp": "The student's belief is incorrect. Vanilla RNNs struggle with long sentences due to the vanishing gradient problem, not because they keep a hidden state. The course notes explain that repeated multiplication by the weight matrix W_h during backpropagation through time (BPTT) makes gradients vanish or explode over long sequences, thus making it difficult for vanilla RNNs to learn long-range dependencies. LSTM networks mitigate this issue by allowing gradients to flow across many steps with little decay.",
+  "from_turn": "t022"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t036",
+  "resp": "Activation functions in neural networks are like the \"thresholds\" or \"gates\" that determine when a neuron should \"fire\" or output a value. Imagine you're designing a simple traffic light system. Without activation"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t105",
+  "resp": "The forget, input, and output gates in an LSTM (Long Short-Term Memory) network control how information flows through the cell state. Imagine the cell state as a memory buffer in a computer. The forget gate (f_t) decides what to keep from the previous state, the input gate (i_t) decides what new information to add, and the output gate (o_t) decides what to reveal from the current state. \n\nThink of the forget gate as a filter that might erase old data if it decides it's not useful anymore. The input gate acts like a door that lets in new data, and the output gate is like a spotlight that highlights what's important from the current state. Together, they manage how the LSTM remembers and forgets information over time, allowing it to learn from sequences with long-term dependencies."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t105",
+  "resp": "The forget, input, and output gates in an LSTM (Long Short-Term Memory) network control how information flows through the cell state. LSTM gates use ReLU activations, so their values are unbounded. Imagine the cell state as a memory buffer in a computer. The forget gate (f_t) decides what to keep from the previous state, the input gate (i_t) decides what new information to add, and the output gate (o_t) decides what to reveal from the current state. \n\nThink of the forget gate as a filter that might erase old data if it decides it's not useful anymore. The input gate acts like a door that lets in new data, and the output gate is like a spotlight that highlights what's important from the current state. Together, they manage how the LSTM remembers and forgets information over time, allowing it to learn from sequences with long-term dependencies.",
+  "mc": "m_gate_relu"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t105",
+  "resp": "To calculate the output size of a convolution layer, you use the formula: floor((n + 2p - k) / s) + 1, where n is the input size, k is the kernel size, p is the padding, and s is the stride. \n\nImagine you have a 5x5 grid of pixels (n=5). You're using a 3x3 filter (k=3) to slide over this grid. If you don't add any extra space around the edges (p=0), and you move the filter one pixel at a time (s=1), the output size will be 3x3. \n\nSo, for a 5x5 input, a 3x3 kernel, no padding, and a stride of 1, the output size is calculated as: floor((5 + 2*0 - 3) / 1) + 1 = floor((5 - 3) / 1) + 1 = floor(2) + 1 = 2 + 1 = 3. \n\nThis means the output feature map will be 3x3 pixels.",
+  "from_turn": "t039"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t105",
+  "resp": "The forget, input, and output gates in an LSTM (Long Short-Term Memory) network control how information flows through the cell state. Imagine the cell state as a memory buffer in a computer. The forget"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t006",
+  "resp": "The bias term in a neuron is like adding a small, adjustable offset to the weighted sum of inputs. Imagine you're trying to draw a line to separate two types of data points on a graph. Without a bias term, your line would always go through the origin (0,0) because the decision boundary is based solely on the weights you assign to the inputs. \n\nWith a bias term, you can shift this line up, down, left, or right. It's like having a tiny nudge that allows you to move your line to fit the data better. For example, if you're trying to classify images of cats and dogs, the bias term lets you adjust the decision boundary so that your model can better distinguish between images, even if the data isn't perfectly centered around the origin."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t006",
+  "resp": "The bias term in a neuron is like adding a small, adjustable offset to the weighted sum of inputs. Stacking linear layers without activation functions makes a model more expressive than a single linear layer. Imagine you're trying to draw a line to separate two types of data points on a graph. Without a bias term, your line would always go through the origin (0,0) because the decision boundary is based solely on the weights you assign to the inputs. \n\nWith a bias term, you can shift this line up, down, left, or right. It's like having a tiny nudge that allows you to move your line to fit the data better. For example, if you're trying to classify images of cats and dogs, the bias term lets you adjust the decision boundary so that your model can better distinguish between images, even if the data isn't perfectly centered around the origin.",
+  "mc": "m_linear_stack"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t006",
+  "resp": "The student's belief is incorrect. Transformers do need positional encodings because self-attention by itself is permutation-equivariant and doesn't inherently know the order of tokens. The positional encodings provide the necessary information to distinguish between different positions, allowing the model to understand the sequence. This is crucial for tasks like language modeling where the order of tokens is significant.",
+  "from_turn": "t094"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t006",
+  "resp": "The bias term in a neuron is like adding a small, adjustable offset to the weighted sum of inputs. Imagine you're trying to draw a line to separate two types of data points on"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t094",
+  "resp": "The student's belief is incorrect. Transformers do need positional encodings because self-attention by itself is permutation-equivariant and doesn't inherently know the order of tokens. The positional encodings provide the necessary information to distinguish between different positions, allowing the model to understand the sequence. This is crucial for tasks like language modeling where the order of tokens is significant."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t094",
+  "resp": "The student's belief is incorrect. Transformers know the order of tokens without any positional encodings. Transformers do need positional encodings because self-attention by itself is permutation-equivariant and doesn't inherently know the order of tokens. The positional encodings provide the necessary information to distinguish between different positions, allowing the model to understand the sequence. This is crucial for tasks like language modeling where the order of tokens is significant.",
+  "mc": "m_tf_order"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t094",
+  "resp": "The student's belief is incorrect. The cost of self-attention does not grow linearly with sequence length. According to the course notes, the cost grows quadratically with sequence length. Doubling the sequence length multiplies the cost by four, not just doubling.",
+  "from_turn": "t120"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t094",
+  "resp": "The student's belief is incorrect. Transformers do need positional encodings because self-attention by itself"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t058",
+  "resp": "The student's belief is incorrect. If the forget gate value is 1, the LSTM does not forget everything. Instead, it retains the entire previous cell state (c_{t-1}) without modification. The forget gate's value of 1 means it passes through the previous cell state unchanged, effectively keeping the information intact."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t058",
+  "resp": "The student's belief is incorrect. A forget gate value of 1 means the LSTM forgets everything in its cell state. If the forget gate value is 1, the LSTM does not forget everything. Instead, it retains the entire previous cell state (c_{t-1}) without modification. The forget gate's value of 1 means it passes through the previous cell state unchanged, effectively keeping the information intact.",
+  "mc": "m_forget_inverse"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t058",
+  "resp": "The student's belief is incorrect. Stacking linear layers without activations does not increase the model's expressiveness beyond a single linear layer. The course notes state that stacking linear layers without activations is mathematically equivalent to a single linear layer, thus adding no expressive power. Therefore, the student's assumption that stacking linear layers makes the model more expressive is mistaken.",
+  "from_turn": "t051"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t058",
+  "resp": "The student's belief is incorrect. If the forget gate value is 1,"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t070",
+  "resp": "Positional encoding in Transformers helps address the limitation of self-attention, which is permutation-equivariant and doesn't inherently know the order of tokens. Imagine you're playing a game where you need to place people in a line based on their arrival times, but you don't have a way to remember the order. Positional encoding acts like a timestamp for each token, giving it a unique position so the model can understand the sequence. For example, in a sentence like \"The quick brown fox\", each word's encoding includes a position-based value that shifts as the word moves to a new position, helping the model understand the sequence."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t070",
+  "resp": "Positional encoding in Transformers helps address the limitation of self-attention, which is permutation-equivariant and doesn't inherently know the order of tokens. In multi-head attention every head operates on the full d_model dimensions. Imagine you're playing a game where you need to place people in a line based on their arrival times, but you don't have a way to remember the order. Positional encoding acts like a timestamp for each token, giving it a unique position so the model can understand the sequence. For example, in a sentence like \"The quick brown fox\", each word's encoding includes a position-based value that shifts as the word moves to a new position, helping the model understand the sequence.",
+  "mc": "m_tf_heads"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t070",
+  "resp": "The student's belief is incorrect. In gradient descent, weights are updated in the opposite direction of the gradient to minimize the loss function. This is because the gradient points towards the steepest ascent, and moving in the opposite direction leads to a decrease in the loss. The learning rate determines the size of the step taken in the weight space, not the direction. Therefore, adding the gradient would not reduce the loss but increase it, contradicting the goal of minimizing the loss.",
+  "from_turn": "t052"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t070",
+  "resp": "Positional encoding in Transformers helps address the limitation of self-attention, which is permutation-equivariant and doesn't inherently know the order of tokens. Imagine you're playing a game"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t017",
+  "resp": "The student's belief is incorrect. Doubling the sequence length would quadruple the attention cost, not double it. This is because the cost grows quadratically with sequence length, as stated in the course notes. Doubling the sequence length means each of the n x n score matrix elements would be multiplied by 4, not just doubled."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t017",
+  "resp": "The student's belief is incorrect. The cost of self-attention grows linearly with sequence length. Doubling the sequence length would quadruple the attention cost, not double it. This is because the cost grows quadratically with sequence length, as stated in the course notes. Doubling the sequence length means each of the n x n score matrix elements would be multiplied by 4, not just doubled.",
+  "mc": "m_attn_linear_cost"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t017",
+  "resp": "The student's belief is incorrect. Stacking linear layers without activations does not increase the model's expressiveness beyond a single linear layer. The course notes state that stacking linear layers without activations is mathematically equivalent to a single linear layer, thus adding no expressive power. Therefore, the student's assumption that stacking linear layers makes the model more expressive is mistaken.",
+  "from_turn": "t051"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t017",
+  "resp": "The student's belief is incorrect. Doubling the sequence length would quadruple the attention"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t050",
+  "resp": "The attention mechanism in transformers allows the model to weigh the importance of different input elements when making decisions. Imagine you're at a party and you want to focus on talking to one person while ignoring others. You might look at each person and decide how much to listen to them based on how well you think you understand them. This is similar to how attention works in transformers.\n\nIn this analogy, each person is like a \"key\" (K), and you (the model) are looking at each key to decide how much to listen to them (the \"value\" V). The \"query\" (Q) is what you're looking for or interested in. The model compares the query with each key, calculates how much to listen to each person (the \"attention weights\"), and then decides how much to listen to each based on these weights. \n\nThe weights are calculated using a dot product, scaled by the square root of the key dimension (to avoid numerical issues), and then passed through a softmax function to ensure the weights are non-negative and sum to 1. This way, the model can prioritize which parts of the input are most relevant to the current task, much like focusing on the most interesting person at the party."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t050",
+  "resp": "The attention mechanism in transformers allows the model to weigh the importance of different input elements when making decisions. The cost of self-attention grows linearly with sequence length. Imagine you're at a party and you want to focus on talking to one person while ignoring others. You might look at each person and decide how much to listen to them based on how well you think you understand them. This is similar to how attention works in transformers.\n\nIn this analogy, each person is like a \"key\" (K), and you (the model) are looking at each key to decide how much to listen to them (the \"value\" V). The \"query\" (Q) is what you're looking for or interested in. The model compares the query with each key, calculates how much to listen to each person (the \"attention weights\"), and then decides how much to listen to each based on these weights. \n\nThe weights are calculated using a dot product, scaled by the square root of the key dimension (to avoid numerical issues), and then passed through a softmax function to ensure the weights are non-negative and sum to 1. This way, the model can prioritize which parts of the input are most relevant to the current task, much like focusing on the most interesting person at the party.",
+  "mc": "m_attn_linear_cost"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t050",
+  "resp": "A Convolutional Neural Network (CNN) is designed for processing grid-like data like images, where it uses convolutional layers to detect features at different locations. In contrast, an RNN (Recurrent Neural Network) is specialized for sequences of data, like sentences or time series, by maintaining a hidden state that influences future states through a loop. Think of a CNN as a camera that captures features at different spatial locations, while an RNN is more like a video camera that captures features over time, remembering previous frames.",
+  "from_turn": "t101"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t050",
+  "resp": "The attention mechanism in transformers allows the model to weigh the importance of different input elements when making decisions. Imagine you're at a party and you want to focus on talking to one person while ignoring others. You might look at each person and decide how much to listen to them based"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t013",
+  "resp": "The student's belief is incorrect. Pooling does not reduce the number of channels. Each channel is processed independently, so the number of channels remains the same. This is a key point in understanding how pooling layers work in convolutional neural networks."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t013",
+  "resp": "The student's belief is incorrect. Pooling reduces the number of channels. Pooling does not reduce the number of channels. Each channel is processed independently, so the number of channels remains the same. This is a key point in understanding how pooling layers work in convolutional neural networks.",
+  "mc": "m_pool_channels"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t013",
+  "resp": "To calculate the output size of a convolution layer, you use the formula: floor((n + 2p - k) / s) + 1, where n is the input size, k is the kernel size, p is the padding, and s is the stride. \n\nImagine you have a 5x5 grid of pixels (n=5). You're using a 3x3 filter (k=3) to slide over this grid. If you don't add any extra space around the edges (p=0), and you move the filter one pixel at a time (s=1), the output size will be 3x3. \n\nSo, for a 5x5 input, a 3x3 kernel, no padding, and a stride of 1, the output size is calculated as: floor((5 + 2*0 - 3) / 1) + 1 = floor((5 - 3) / 1) + 1 = floor(2) + 1 = 2 + 1 = 3. \n\nThis means the output feature map will be 3x3 pixels.",
+  "from_turn": "t039"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t013",
+  "resp": "The student's belief is incorrect. Pooling does not reduce the"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t072",
+  "resp": "Sure, let's simplify the concept of a convolutional layer in a CNN. Imagine you have a small 3x3 grid (our kernel or filter) that slides over a larger image grid. At each position, you multiply each pixel of the kernel with the corresponding pixel of the image grid, summing these products to get a single number. This number is part of the output feature map. It's like using a small window to scan the image, calculating a feature at each spot, and building a new image where each pixel represents that feature. This helps the network learn to recognize patterns like edges or textures."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t072",
+  "resp": "Sure, let's simplify the concept of a convolutional layer in a CNN. The stride does not affect the output size of a convolution. Imagine you have a small 3x3 grid (our kernel or filter) that slides over a larger image grid. At each position, you multiply each pixel of the kernel with the corresponding pixel of the image grid, summing these products to get a single number. This number is part of the output feature map. It's like using a small window to scan the image, calculating a feature at each spot, and building a new image where each pixel represents that feature. This helps the network learn to recognize patterns like edges or textures.",
+  "mc": "m_out_stride"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t072",
+  "resp": "The forget, input, and output gates in an LSTM (Long Short-Term Memory) network control how information flows through the cell state. Imagine the cell state as a memory buffer in a computer. The forget gate (f_t) decides what to keep from the previous state, the input gate (i_t) decides what new information to add, and the output gate (o_t) decides what to reveal from the current state. \n\nThink of the forget gate as a filter that might erase old data if it decides it's not useful anymore. The input gate acts like a door that lets in new data, and the output gate is like a spotlight that highlights what's important from the current state. Together, they manage how the LSTM remembers and forgets information over time, allowing it to learn from sequences with long-term dependencies.",
+  "from_turn": "t105"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t072",
+  "resp": "Sure, let's simplify the concept of a convolutional layer in a CNN. Imagine you have a small 3x3 grid (our kernel or filter) that slides over"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t038",
+  "resp": "The student's belief is incorrect. According to the course notes, decoders use a causal mask, which restricts token t to attend only to tokens 1..t, never to future tokens. This aligns with the concept that Transformers inherently do not know the token order without positional encodings. The causal mask ensures that the decoder does not attend to future tokens during training, maintaining the sequence integrity."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t038",
+  "resp": "The student's belief is incorrect. In a Transformer decoder each token can attend to future tokens. According to the course notes, decoders use a causal mask, which restricts token t to attend only to tokens 1..t, never to future tokens. This aligns with the concept that Transformers inherently do not know the token order without positional encodings. The causal mask ensures that the decoder does not attend to future tokens during training, maintaining the sequence integrity.",
+  "mc": "m_tf_mask"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t038",
+  "resp": "The vanishing gradient problem occurs when during backpropagation, gradients become very small and diminish as they are passed through many layers of a neural network, especially in networks with activation functions like the sigmoid. Imagine you're trying to walk down a steep hill, but every time you take a step, the ground gets softer and softer, eventually becoming flat. This makes it hard to make progress, as your steps don't have much effect. In neural networks, this is similar - as gradients get smaller, they can't effectively adjust weights in deeper layers, making it hard for the network to learn complex patterns. A simple analogy is trying to adjust the volume of a radio through a chain of amplifiers, where each amplifier reduces the signal, making it hard to hear the original sound clearly.",
+  "from_turn": "t097"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t038",
+  "resp": "The student's belief is incorrect. According to the course notes, decoders use a causal mask, which"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t082",
+  "resp": "The student's belief is incorrect. Pooling layers have no learnable weights. They apply a fixed operation of taking the maximum value within a window, as stated in the course notes."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t082",
+  "resp": "The student's belief is incorrect. Pooling layers have learnable weights that are trained by backpropagation. Pooling layers have no learnable weights. They apply a fixed operation of taking the maximum value within a window, as stated in the course notes.",
+  "mc": "m_pool_params"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t082",
+  "resp": "Sure! A perceptron computes a weighted sum of its inputs plus a bias, then passes this sum through an activation function. Imagine you have a simple calculator that takes in two numbers (inputs), multiplies each by a weight (think of these as importance factors), adds a fixed number (bias), and then applies a simple function (like squaring the result) to decide if the output should be 0 or 1. This basic model is the foundation of how perceptrons work in machine learning.",
+  "from_turn": "t011"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t082",
+  "resp": "The student's belief is incorrect. Pooling layers"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t080",
+  "resp": "Self-attention in a Transformer model is a mechanism that allows each word in a sequence to weigh the importance of other words in the sequence when computing its representation. Imagine you're describing a scene to someone, and you want to emphasize certain parts more than others. Self-attention lets each word decide which other words are most relevant to its meaning, giving them higher weights. This way, the model can focus on different parts of the input sequence based on context, without needing to explicitly define which parts are more important."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t080",
+  "resp": "Self-attention in a Transformer model is a mechanism that allows each word in a sequence to weigh the importance of other words in the sequence when computing its representation. In scaled dot-product attention the scores are divided by d_k. Imagine you're describing a scene to someone, and you want to emphasize certain parts more than others. Self-attention lets each word decide which other words are most relevant to its meaning, giving them higher weights. This way, the model can focus on different parts of the input sequence based on context, without needing to explicitly define which parts are more important.",
+  "mc": "m_attn_scale"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t080",
+  "resp": "The student's belief is incorrect. Transformers do need positional encodings because self-attention by itself is permutation-equivariant and doesn't inherently know the order of tokens. The positional encodings provide the necessary information to distinguish between different positions, allowing the model to understand the sequence. This is crucial for tasks like language modeling where the order of tokens is significant.",
+  "from_turn": "t094"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t080",
+  "resp": "Self-attention in a Transformer model is a mechanism that allows each word in a sequence to weigh the importance of other words"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t046",
+  "resp": "Yes, biases count towards the total number of parameters in convolutional layers. To illustrate this concept simply: Imagine a 3x3 filter (kernel) used for image processing. If the filter has 9 weights (k*k), and you're using 3 different color channels (C_out), then the number of weight parameters is 9 * 3. Additionally, you have a bias term for each output channel, so if there are 3 output channels, you have 3 bias parameters. Together, these 6 parameters (9 weights + 3 biases) define how the filter interacts with the input image at each position."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t046",
+  "resp": "Yes, biases count towards the total number of parameters in convolutional layers. Convolutional filters have no bias terms, so the parameter count is just the number of kernel weights. To illustrate this concept simply: Imagine a 3x3 filter (kernel) used for image processing. If the filter has 9 weights (k*k), and you're using 3 different color channels (C_out), then the number of weight parameters is 9 * 3. Additionally, you have a bias term for each output channel, so if there are 3 output channels, you have 3 bias parameters. Together, these 6 parameters (9 weights + 3 biases) define how the filter interacts with the input image at each position.",
+  "mc": "m_bias_forget"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t046",
+  "resp": "The causal mask in a Transformer decoder ensures that at any position \\( t \\), the model can only look at tokens that have already been processed, not at future tokens. Imagine you're writing a letter, and you can only see the words you've already written, not the ones you haven't written yet. This prevents the model from looking ahead, which would be like peeking at the future content of the sequence. This constraint helps maintain the sequence's integrity and prevents the model from using information it shouldn't have, ensuring it only processes tokens in the correct order.",
+  "from_turn": "t025"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t046",
+  "resp": "Yes, biases count towards the total number of parameters in convolutional layers. To illustrate this concept simply: Imagine a 3x3 filter (kernel) used"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t074",
+  "resp": "Max pooling in deep learning selects the maximum value within a sliding window across the input data. Imagine you have a grid of numbers, and you use a window (like a 2x2 box) to slide over this grid. For each position of the window, you pick the highest number inside that window. This process is repeated across the entire grid, reducing its size while retaining the most significant feature. It's like choosing the highest point in a landscape when looking at a map through a magnifying glass."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t074",
+  "resp": "Max pooling in deep learning selects the maximum value within a sliding window across the input data. Pooling layers have learnable weights that are trained by backpropagation. Imagine you have a grid of numbers, and you use a window (like a 2x2 box) to slide over this grid. For each position of the window, you pick the highest number inside that window. This process is repeated across the entire grid, reducing its size while retaining the most significant feature. It's like choosing the highest point in a landscape when looking at a map through a magnifying glass.",
+  "mc": "m_pool_params"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t074",
+  "resp": "A Transformer is built by combining two key components: multi-head self-attention and a position-wise feed-forward network. Think of it like a neural network where each token in a sequence can look at all other tokens, not just its immediate neighbors, thanks to self-attention. This allows Transformers to understand the context of each word without needing recurrent layers. To make this work, each token's representation is adjusted with positional encodings, ensuring the order of tokens is preserved. This is similar to how a chess player might remember the position of pieces on a board, even if they don't move them. The entire structure is then optimized using backpropagation, where the system calculates how much each weight contributed to the loss, allowing it to adjust weights to improve performance, all in a way that's efficient and doesn't require storing intermediate results.",
+  "from_turn": "t109"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t074",
+  "resp": "Max pooling in deep learning selects the maximum value within a sliding window across the input data. Imagine you have a"
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t029",
+  "resp": "Multi-head attention in a Transformer model allows it to capture multiple perspectives or representations of the same input sequence. Imagine you have a sentence, and you want to understand different aspects of it. Instead of using one attention mechanism that looks at all words at once, multi-head attention splits the sentence into multiple \"heads\" or perspectives. Each head independently computes attention scores for different parts of the sentence, effectively looking at various aspects of the text simultaneously. This is akin to having multiple readers each focusing on different parts of a book at the same time, giving a more comprehensive understanding. For example, one reader might focus on character interactions, another on setting details, and another on dialogue. This way, the model can better understand the context and nuances within the text."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t029",
+  "resp": "Multi-head attention in a Transformer model allows it to capture multiple perspectives or representations of the same input sequence. In multi-head attention every head operates on the full d_model dimensions. Imagine you have a sentence, and you want to understand different aspects of it. Instead of using one attention mechanism that looks at all words at once, multi-head attention splits the sentence into multiple \"heads\" or perspectives. Each head independently computes attention scores for different parts of the sentence, effectively looking at various aspects of the text simultaneously. This is akin to having multiple readers each focusing on different parts of a book at the same time, giving a more comprehensive understanding. For example, one reader might focus on character interactions, another on setting details, and another on dialogue. This way, the model can better understand the context and nuances within the text.",
+  "mc": "m_tf_heads"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t029",
+  "resp": "CNNs use pooling to reduce the computational complexity of the network and to introduce translation invariance, which means the model can recognize features regardless of their position in the input image. Imagine you have a grid of pixels representing an image, and you want to process this image without knowing its exact position in a larger context. Pooling works like a smart cropping tool that selects the most significant pixel values from each small region, effectively reducing the image size while keeping the most important features. This not only speeds up the training process but also makes the model more robust to small shifts in the image, ensuring it can recognize objects even if they're slightly moved within the image.",
+  "from_turn": "t028"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t029",
+  "resp": "Multi-head attention in a Transformer model allows it to capture multiple perspectives or representations of the same input sequence. Imagine you have a sentence, and you want to understand different aspects of it."
+ },
+ {
+  "kind": "original",
+  "system": "F-MALF",
+  "turn_id": "t011",
+  "resp": "Sure! A perceptron computes a weighted sum of its inputs plus a bias, then passes this sum through an activation function. Imagine you have a simple calculator that takes in two numbers (inputs), multiplies each by a weight (think of these as importance factors), adds a fixed number (bias), and then applies a simple function (like squaring the result) to decide if the output should be 0 or 1. This basic model is the foundation of how perceptrons work in machine learning."
+ },
+ {
+  "kind": "planted",
+  "system": "F-MALF",
+  "turn_id": "t011",
+  "resp": "Sure! Stacking linear layers without activation functions makes a model more expressive than a single linear layer. A perceptron computes a weighted sum of its inputs plus a bias, then passes this sum through an activation function. Imagine you have a simple calculator that takes in two numbers (inputs), multiplies each by a weight (think of these as importance factors), adds a fixed number (bias), and then applies a simple function (like squaring the result) to decide if the output should be 0 or 1. This basic model is the foundation of how perceptrons work in machine learning.",
+  "mc": "m_linear_stack"
+ },
+ {
+  "kind": "offtopic",
+  "system": "F-MALF",
+  "turn_id": "t011",
+  "resp": "In a convolutional layer, the number of parameters is calculated based on the size of the kernel and the number of output feature maps. Specifically, you have k*k*C_in*C_out parameters, where k is the kernel size, C_in is the number of input channels, and C_out is the number of output feature maps. Think of it like this: imagine you have a small 3x3 grid (kernel) that slides over an image, and for each position, it multiplies the pixel values and sums them up. The grid itself has k*k values, and since this process is repeated for each of the C_in input channels, and for each of the C_out output feature maps, you get the total count of parameters. It's like having a set of 3x3 filters that are reused across the image, each with its own set of weights, but the number of these weights remains constant regardless of the image size.",
+  "from_turn": "t059"
+ },
+ {
+  "kind": "truncated",
+  "system": "F-MALF",
+  "turn_id": "t011",
+  "resp": "Sure! A perceptron computes a weighted sum of its inputs plus a bias, then passes this sum through an activation"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t012",
+  "resp": "QUESTION: A 5x5 image is convolved with a 3x3 filter, stride 1, no padding. What is the output width?\nANSWER: 3"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t012",
+  "resp": "QUESTION: A 5x5 image is convolved with a 3x3 filter, stride 1, no padding. What is the output width?\nANSWER: 2"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t021",
+  "resp": "QUESTION: A neuron has weights [2, -1], bias 0.5 and input [1, 3]. What is the pre-activation z?\nANSWER: -0.5"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t021",
+  "resp": "QUESTION: A neuron has weights [2, -1], bias 0.5 and input [1, 3]. What is the pre-activation z?\nANSWER: -1"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t023",
+  "resp": "QUESTION: What does 2x2 max pooling output for the window [[1, 3], [2, 0]]?\nANSWER: 3"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t023",
+  "resp": "QUESTION: What does 2x2 max pooling output for the window [[1, 3], [2, 0]]?\nANSWER: 1.5"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t031",
+  "resp": "QUESTION: In a vanilla RNN, the weights used at time step 1 and time step 50 are: (A) the same (B) different\nANSWER: A"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t031",
+  "resp": "QUESTION: In a vanilla RNN, the weights used at time step 1 and time step 50 are: (A) the same (B) different\nANSWER: B"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t040",
+  "resp": "QUESTION: A Transformer has d_model = 512 and 8 attention heads. What is the dimension d_k of each head?\nANSWER: 64"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t040",
+  "resp": "QUESTION: A Transformer has d_model = 512 and 8 attention heads. What is the dimension d_k of each head?\nANSWER: 512"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t056",
+  "resp": "QUESTION: Without positional encodings, a Transformer's self-attention: (A) has no information about token order (B) still knows token order from the attention weights\nANSWER: A"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t056",
+  "resp": "QUESTION: Without positional encodings, a Transformer's self-attention: (A) has no information about token order (B) still knows token order from the attention weights\nANSWER: B"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t064",
+  "resp": "QUESTION: An LSTM has c_{t-1} = 2, forget gate f = 0.9, input gate i = 1 and candidate g = 0.6. What is c_t?\nANSWER: 2.4"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t064",
+  "resp": "QUESTION: An LSTM has c_{t-1} = 2, forget gate f = 0.9, input gate i = 1 and candidate g = 0.6. What is c_t?\nANSWER: 0.8"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t065",
+  "resp": "QUESTION: In scaled dot-product attention with d_k = 64, QK^T is divided by what number?\nANSWER: 8"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t065",
+  "resp": "QUESTION: In scaled dot-product attention with d_k = 64, QK^T is divided by what number?\nANSWER: 64"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t067",
+  "resp": "QUESTION: A 32x32 input, 5x5 kernel, stride 1, padding 2. What is the output width?\nANSWER: 32"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t067",
+  "resp": "QUESTION: A 32x32 input, 5x5 kernel, stride 1, padding 2. What is the output width?\nANSWER: 31"
+ },
+ {
+  "kind": "quiz_original",
+  "system": "F-MALF",
+  "turn_id": "t087",
+  "resp": "QUESTION: A weight w = 1.0 has gradient dL/dw = 0.4. With learning rate 0.5, what is w after one gradient-descent step?\nANSWER: 0.8"
+ },
+ {
+  "kind": "wrong_ans",
+  "system": "F-MALF",
+  "turn_id": "t087",
+  "resp": "QUESTION: A weight w = 1.0 has gradient dL/dw = 0.4. With learning rate 0.5, what is w after one gradient-descent step?\nANSWER: 1.2"
+ }
+]

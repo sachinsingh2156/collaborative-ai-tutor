@@ -1,5 +1,5 @@
 {
- "index_build_s": 0.4069872498512268,
+ "index_build_s": 0.6184373750002123,
  "F-MALF": {
   "wall_s": 256.4681139579043,
   "resident_bytes": 4119267899,
@@ -66,6 +66,148 @@
   "models": [
    "qwen3:30b-a3b",
    "nomic-embed-text"
+  ]
+ },
+ "F-MALF-rerun": {
+  "wall_s": 110.31746916600969,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-allAgents-noCap": {
+  "wall_s": 522.6849477079813,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-verify": {
+  "wall_s": 153.78011662495555,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-escalate": {
+  "wall_s": 214.12515687500127,
+  "resident_bytes": 22121377953,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b",
+   "qwen3:30b-a3b"
+  ]
+ },
+ "F-MALF-rerun2": {
+  "wall_s": 110.20604683301644,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "B1-Single-L-rerun": {
+  "wall_s": 181.42610416701064,
+  "resident_bytes": 19709810440,
+  "models": [
+   "qwen3:30b-a3b",
+   "nomic-embed-text"
+  ]
+ },
+ "B1-Single-S-rerun": {
+  "wall_s": 135.87478650000412,
+  "resident_bytes": 2747300576,
+  "models": [
+   "qwen2.5:3b",
+   "nomic-embed-text"
+  ]
+ },
+ "B2-MAS-L-rerun": {
+  "wall_s": 1531.9236115830136,
+  "resident_bytes": 19709810440,
+  "models": [
+   "qwen3:30b-a3b",
+   "nomic-embed-text"
+  ]
+ },
+ "F-MALF-allAgents-rerun": {
+  "wall_s": 506.05887879198417,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-allAgents-noCap-rerun": {
+  "wall_s": 520.3833192920429,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-verify-rerun": {
+  "wall_s": 153.6066479999572,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-escalate-rerun": {
+  "wall_s": 214.07639683398884,
+  "resident_bytes": 22121377953,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b",
+   "qwen3:30b-a3b"
+  ]
+ },
+ "F-MALF-rerun3": {
+  "wall_s": 109.65214683295926,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-noCache-rerun": {
+  "wall_s": 111.94819912494859,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-noRAG-rerun": {
+  "wall_s": 89.78475175000494,
+  "resident_bytes": 4114350078,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:1.5b",
+   "qwen2.5:3b"
+  ]
+ },
+ "F-MALF-homog3B-rerun": {
+  "wall_s": 151.1017542500049,
+  "resident_bytes": 2747300576,
+  "models": [
+   "nomic-embed-text",
+   "qwen2.5:3b"
   ]
  }
 }

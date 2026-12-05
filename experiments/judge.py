@@ -110,18 +110,20 @@ def main():
     ap.add_argument("--judge", default="gemma3:12b")
     ap.add_argument("--subset", type=int, default=0, help="only first N explain/doubt turns (agreement check)")
     ap.add_argument("--systems", default="")
+    ap.add_argument("--outdir", default="", help="write judgements here instead of results/judged (round-2 panel)")
     ap.add_argument("--rejudge", default="", help="comma-separated intents to re-score in existing judged files")
     a = ap.parse_args()
     course = Course()
     W = {t["id"]: t for t in json.loads((ROOT / "data" / "workload.json").read_text())}
-    JUD.mkdir(parents=True, exist_ok=True)
+    jud = pathlib.Path(a.outdir) if a.outdir else JUD
+    jud.mkdir(parents=True, exist_ok=True)
     tag = a.judge.replace(":", "_")
     files = sorted(RAW.glob("*.jsonl"))
     if a.systems:
         files = [f for f in files if f.stem in a.systems.split(",")]
     llm.warm(a.judge)
     for f in files:
-        out = JUD / f"{f.stem}__{tag}.jsonl"
+        out = jud / f"{f.stem}__{tag}.jsonl"
         rows = [json.loads(x) for x in f.read_text().splitlines()]
         if a.subset:
             rows = [r for r in rows if W[r["turn_id"]]["intent"] in ("explain", "doubt")][:a.subset]

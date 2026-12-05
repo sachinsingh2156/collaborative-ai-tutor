@@ -1,0 +1,1329 @@
+{
+ "systems": [
+  {
+   "system": "B1-Single-L",
+   "turns": 122,
+   "success": 0.9098360655737705,
+   "success_ci": [
+    0.860655737704918,
+    0.9590163934426229
+   ],
+   "compute_s": 3.096274066918032,
+   "cost_per_success_s": 3.4031120375135133,
+   "llm_calls": 1.0,
+   "tokens": 550.5573770491803,
+   "gflops": 3476.8250000000003,
+   "latency_p50": 2.9711651038378477,
+   "latency_p95": 4.508247998170553,
+   "wall_min": 6.323282094431731,
+   "resident_gb": 19.640950454,
+   "by_intent": {
+    "explain": 0.9302325581395349,
+    "doubt": 1.0,
+    "quiz": 0.9,
+    "evaluate": 1.0,
+    "next": 0.4166666666666667
+   }
+  },
+  {
+   "system": "B2-MAS-L",
+   "turns": 122,
+   "success": 0.9180327868852459,
+   "success_ci": [
+    0.8688524590163934,
+    0.9590163934426229
+   ],
+   "compute_s": 18.347779025909837,
+   "cost_per_success_s": 19.985973581794642,
+   "llm_calls": 6.0,
+   "tokens": 3817.8278688524592,
+   "gflops": 25040.81024590164,
+   "latency_p50": 18.04532245802693,
+   "latency_p95": 30.07437784946521,
+   "wall_min": 37.411063759021154,
+   "resident_gb": 19.640950454,
+   "by_intent": {
+    "explain": 1.0,
+    "doubt": 1.0,
+    "quiz": 0.9,
+    "evaluate": 1.0,
+    "next": 0.25
+   }
+  },
+  {
+   "system": "B1-Single-S",
+   "turns": 122,
+   "success": 0.8688524590163934,
+   "success_ci": [
+    0.8114754098360656,
+    0.9262295081967213
+   ],
+   "compute_s": 1.9868977945000001,
+   "cost_per_success_s": 2.286806895556604,
+   "llm_calls": 1.0,
+   "tokens": 540.327868852459,
+   "gflops": 3192.7864754098355,
+   "latency_p50": 1.7683920001145452,
+   "latency_p95": 3.2464066579937922,
+   "wall_min": 4.064643250685185,
+   "resident_gb": 2.764811795,
+   "by_intent": {
+    "explain": 1.0,
+    "doubt": 0.896551724137931,
+    "quiz": 0.8,
+    "evaluate": 0.8928571428571429,
+    "next": 0.3333333333333333
+   }
+  },
+  {
+   "system": "F-MALF",
+   "turns": 122,
+   "success": 0.9016393442622951,
+   "success_ci": [
+    0.8442622950819673,
+    0.9508196721311475
+   ],
+   "compute_s": 2.0910407083360654,
+   "cost_per_success_s": 2.3191542401545453,
+   "llm_calls": 0.7049180327868853,
+   "tokens": 266.172131147541,
+   "gflops": 1427.7630327868849,
+   "latency_p50": 1.570206729695201,
+   "latency_p95": 6.257400937727652,
+   "wall_min": 4.274468565965071,
+   "resident_gb": 4.119267899,
+   "by_intent": {
+    "explain": 0.8837209302325582,
+    "doubt": 1.0,
+    "quiz": 1.0,
+    "evaluate": 1.0,
+    "next": 0.4166666666666667
+   }
+  },
+  {
+   "system": "F-MALF-allAgents",
+   "turns": 122,
+   "success": 0.7950819672131147,
+   "success_ci": [
+    0.7213114754098361,
+    0.8688524590163934
+   ],
+   "compute_s": 7.345410049377049,
+   "cost_per_success_s": 9.238556969319587,
+   "llm_calls": 3.0163934426229506,
+   "tokens": 1471.139344262295,
+   "gflops": 8874.460409836069,
+   "latency_p50": 7.470223020995036,
+   "latency_p95": 11.034790029400023,
+   "wall_min": 14.987616178478735,
+   "resident_gb": 4.119267899,
+   "by_intent": {
+    "explain": 0.9302325581395349,
+    "doubt": 0.896551724137931,
+    "quiz": 0.4,
+    "evaluate": 0.8214285714285714,
+    "next": 0.3333333333333333
+   }
+  },
+  {
+   "system": "F-MALF-rerun",
+   "turns": 122,
+   "success": 0.9016393442622951,
+   "success_ci": [
+    0.8442622950819673,
+    0.9508196721311475
+   ],
+   "compute_s": 0.897793093942623,
+   "cost_per_success_s": 0.9957341587363637,
+   "llm_calls": 0.7049180327868853,
+   "tokens": 266.172131147541,
+   "gflops": 1427.7630327868849,
+   "latency_p50": 0.803722958517028,
+   "latency_p95": 2.209420679142931,
+   "wall_min": 1.8386244861001615,
+   "resident_gb": 4.114350078,
+   "by_intent": {
+    "explain": 0.8837209302325582,
+    "doubt": 1.0,
+    "quiz": 1.0,
+    "evaluate": 1.0,
+    "next": 0.4166666666666667
+   }
+  },
+  {
+   "system": "F-MALF-allAgents-noCap",
+   "turns": 122,
+   "success": 0.8524590163934426,
+   "success_ci": [
+    0.7868852459016393,
+    0.9098360655737705
+   ],
+   "compute_s": 4.265634248286885,
+   "cost_per_success_s": 5.003917098951923,
+   "llm_calls": 3.0163934426229506,
+   "tokens": 1479.5737704918033,
+   "gflops": 8926.585163934427,
+   "latency_p50": 4.2243406669877,
+   "latency_p95": 6.303282666308223,
+   "wall_min": 8.711415795133023,
+   "resident_gb": 4.114350078,
+   "by_intent": {
+    "explain": 0.9302325581395349,
+    "doubt": 0.9310344827586207,
+    "quiz": 0.7,
+    "evaluate": 0.9642857142857143,
+    "next": 0.25
+   }
+  },
+  {
+   "system": "F-MALF-verify",
+   "turns": 122,
+   "success": 0.8934426229508197,
+   "success_ci": [
+    0.8360655737704918,
+    0.9426229508196722
+   ],
+   "compute_s": 1.2507933967459013,
+   "cost_per_success_s": 1.3999705908532107,
+   "llm_calls": 1.2459016393442623,
+   "tokens": 501.38524590163934,
+   "gflops": 2881.3800819672124,
+   "latency_p50": 1.0762099790154025,
+   "latency_p95": 3.503597822599113,
+   "wall_min": 2.563001943749259,
+   "resident_gb": 4.114350078,
+   "by_intent": {
+    "explain": 0.8604651162790697,
+    "doubt": 1.0,
+    "quiz": 1.0,
+    "evaluate": 1.0,
+    "next": 0.4166666666666667
+   }
+  },
+  {
+   "system": "F-MALF-escalate",
+   "turns": 122,
+   "success": 0.9180327868852459,
+   "success_ci": [
+    0.8688524590163934,
+    0.9590163934426229
+   ],
+   "compute_s": 1.678710990885246,
+   "cost_per_success_s": 1.8285959007857144,
+   "llm_calls": 1.4344262295081966,
+   "tokens": 577.9590163934427,
+   "gflops": 3386.9976229508197,
+   "latency_p50": 1.1804314164910465,
+   "latency_p95": 6.353290281555379,
+   "wall_min": 3.5687526145833544,
+   "resident_gb": 22.121377953,
+   "by_intent": {
+    "explain": 0.9534883720930233,
+    "doubt": 0.9655172413793104,
+    "quiz": 1.0,
+    "evaluate": 1.0,
+    "next": 0.4166666666666667
+   }
+  }
+ ],
+ "paired": {
+  "F-MALF-allAgents vs F-MALF": {
+   "n": 122,
+   "a_only": 5,
+   "b_only": 18,
+   "diff_pts": -10.655737704918032,
+   "ci_pts": [
+    -18.0327868852459,
+    -3.278688524590164
+   ],
+   "p": 0.010622024536132812
+  },
+  "F-MALF-allAgents vs B1-Single-L": {
+   "n": 122,
+   "a_only": 3,
+   "b_only": 17,
+   "diff_pts": -11.475409836065573,
+   "ci_pts": [
+    -18.0327868852459,
+    -4.918032786885246
+   ],
+   "p": 0.0025768280029296875
+  },
+  "F-MALF-rerun vs F-MALF": {
+   "n": 122,
+   "a_only": 0,
+   "b_only": 0,
+   "diff_pts": 0.0,
+   "ci_pts": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  },
+  "F-MALF-rerun vs B1-Single-L": {
+   "n": 122,
+   "a_only": 5,
+   "b_only": 6,
+   "diff_pts": -0.819672131147541,
+   "ci_pts": [
+    -5.737704918032787,
+    4.918032786885246
+   ],
+   "p": 1.0
+  },
+  "F-MALF-allAgents-noCap vs F-MALF": {
+   "n": 122,
+   "a_only": 5,
+   "b_only": 11,
+   "diff_pts": -4.918032786885246,
+   "ci_pts": [
+    -11.475409836065573,
+    1.639344262295082
+   ],
+   "p": 0.210113525390625
+  },
+  "F-MALF-allAgents-noCap vs B1-Single-L": {
+   "n": 122,
+   "a_only": 3,
+   "b_only": 10,
+   "diff_pts": -5.737704918032787,
+   "ci_pts": [
+    -11.475409836065573,
+    0.0
+   ],
+   "p": 0.09228515625
+  },
+  "F-MALF-verify vs F-MALF": {
+   "n": 122,
+   "a_only": 1,
+   "b_only": 2,
+   "diff_pts": -0.819672131147541,
+   "ci_pts": [
+    -4.098360655737705,
+    1.639344262295082
+   ],
+   "p": 1.0
+  },
+  "F-MALF-verify vs B1-Single-L": {
+   "n": 122,
+   "a_only": 4,
+   "b_only": 6,
+   "diff_pts": -1.639344262295082,
+   "ci_pts": [
+    -6.557377049180328,
+    3.278688524590164
+   ],
+   "p": 0.75390625
+  },
+  "F-MALF-escalate vs F-MALF": {
+   "n": 122,
+   "a_only": 3,
+   "b_only": 1,
+   "diff_pts": 1.639344262295082,
+   "ci_pts": [
+    -1.639344262295082,
+    4.918032786885246
+   ],
+   "p": 0.625
+  },
+  "F-MALF-escalate vs B1-Single-L": {
+   "n": 122,
+   "a_only": 6,
+   "b_only": 5,
+   "diff_pts": 0.819672131147541,
+   "ci_pts": [
+    -4.918032786885246,
+    6.557377049180328
+   ],
+   "p": 1.0
+  }
+ },
+ "rerun": {
+  "identical_responses": 122,
+  "success_agree": 122,
+  "n": 122,
+  "compute_ratio": 0.4293522791610485
+ },
+ "F-MALF-verify_detail": {
+  "checked_turns": 66,
+  "verifier_status": {
+   "revised": 23,
+   "approved": 43
+  },
+  "changed_turns": 23,
+  "changed_fixed": 1,
+  "changed_broken": 1,
+  "explain_doubt_success": 0.9166666666666666,
+  "fmalf_explain_doubt_success": 0.9305555555555556,
+  "b1l_explain_doubt_success": 0.9583333333333334
+ },
+ "F-MALF-escalate_detail": {
+  "checked_turns": 66,
+  "verifier_status": {
+   "revised": 23,
+   "approved": 43
+  },
+  "changed_turns": 23,
+  "changed_fixed": 3,
+  "changed_broken": 1,
+  "explain_doubt_success": 0.9583333333333334,
+  "fmalf_explain_doubt_success": 0.9305555555555556,
+  "b1l_explain_doubt_success": 0.9583333333333334
+ },
+ "failures": {
+  "F-MALF-allAgents": {
+   "n": 18,
+   "by_reason": {
+    "factual error introduced": 6,
+    "wrong next-topic recommendation": 1,
+    "verdict line lost/wrong": 3,
+    "answer made wrong": 5,
+    "factual error in feedback": 2,
+    "question malformed": 1
+   },
+   "by_intent": {
+    "doubt": 3,
+    "next": 1,
+    "explain": 3,
+    "evaluate": 5,
+    "quiz": 6
+   },
+   "items": [
+    {
+     "turn_id": "t000",
+     "intent": "doubt",
+     "why": "factual error introduced",
+     "words": 90
+    },
+    {
+     "turn_id": "t046",
+     "intent": "doubt",
+     "why": "factual error introduced",
+     "words": 59
+    },
+    {
+     "turn_id": "t052",
+     "intent": "doubt",
+     "why": "factual error introduced",
+     "words": 78
+    },
+    {
+     "turn_id": "t060",
+     "intent": "next",
+     "why": "wrong next-topic recommendation",
+     "words": 54
+    },
+    {
+     "turn_id": "t089",
+     "intent": "explain",
+     "why": "factual error introduced",
+     "words": 98
+    },
+    {
+     "turn_id": "t101",
+     "intent": "explain",
+     "why": "factual error introduced",
+     "words": 65
+    },
+    {
+     "turn_id": "t105",
+     "intent": "explain",
+     "why": "factual error introduced",
+     "words": 92
+    },
+    {
+     "turn_id": "t007",
+     "intent": "evaluate",
+     "why": "verdict line lost/wrong",
+     "words": 104
+    },
+    {
+     "turn_id": "t012",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 41
+    },
+    {
+     "turn_id": "t030",
+     "intent": "evaluate",
+     "why": "factual error in feedback",
+     "words": 81
+    },
+    {
+     "turn_id": "t042",
+     "intent": "evaluate",
+     "why": "factual error in feedback",
+     "words": 82
+    },
+    {
+     "turn_id": "t056",
+     "intent": "quiz",
+     "why": "question malformed",
+     "words": 64
+    },
+    {
+     "turn_id": "t061",
+     "intent": "evaluate",
+     "why": "verdict line lost/wrong",
+     "words": 108
+    },
+    {
+     "turn_id": "t064",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 66
+    },
+    {
+     "turn_id": "t065",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 49
+    },
+    {
+     "turn_id": "t067",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 51
+    },
+    {
+     "turn_id": "t077",
+     "intent": "evaluate",
+     "why": "verdict line lost/wrong",
+     "words": 38
+    },
+    {
+     "turn_id": "t087",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 54
+    }
+   ],
+   "fanout_fixed": 5
+  },
+  "F-MALF-allAgents-noCap": {
+   "n": 11,
+   "by_reason": {
+    "wrong next-topic recommendation": 2,
+    "factual error introduced": 3,
+    "did not answer the question": 2,
+    "answer made wrong": 3,
+    "factual error in feedback": 1
+   },
+   "by_intent": {
+    "next": 2,
+    "doubt": 2,
+    "explain": 3,
+    "quiz": 3,
+    "evaluate": 1
+   },
+   "items": [
+    {
+     "turn_id": "t001",
+     "intent": "next",
+     "why": "wrong next-topic recommendation",
+     "words": 83
+    },
+    {
+     "turn_id": "t016",
+     "intent": "doubt",
+     "why": "factual error introduced",
+     "words": 30
+    },
+    {
+     "turn_id": "t046",
+     "intent": "doubt",
+     "why": "factual error introduced",
+     "words": 49
+    },
+    {
+     "turn_id": "t060",
+     "intent": "next",
+     "why": "wrong next-topic recommendation",
+     "words": 83
+    },
+    {
+     "turn_id": "t084",
+     "intent": "explain",
+     "why": "did not answer the question",
+     "words": 46
+    },
+    {
+     "turn_id": "t089",
+     "intent": "explain",
+     "why": "factual error introduced",
+     "words": 87
+    },
+    {
+     "turn_id": "t101",
+     "intent": "explain",
+     "why": "did not answer the question",
+     "words": 40
+    },
+    {
+     "turn_id": "t040",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 84
+    },
+    {
+     "turn_id": "t042",
+     "intent": "evaluate",
+     "why": "factual error in feedback",
+     "words": 82
+    },
+    {
+     "turn_id": "t067",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 61
+    },
+    {
+     "turn_id": "t087",
+     "intent": "quiz",
+     "why": "answer made wrong",
+     "words": 72
+    }
+   ],
+   "fanout_fixed": 5
+  }
+ },
+ "panel": {
+  "systems": [
+   "B1-Single-L",
+   "B2-MAS-L",
+   "B1-Single-S",
+   "F-MALF",
+   "F-MALF-allAgents",
+   "F-MALF-allAgents-noCap",
+   "F-MALF-verify",
+   "F-MALF-escalate"
+  ],
+  "success": {
+   "gemma3_12b": {
+    "B1-Single-L": 0.9098360655737705,
+    "B2-MAS-L": 0.9180327868852459,
+    "B1-Single-S": 0.8688524590163934,
+    "F-MALF": 0.9016393442622951,
+    "F-MALF-allAgents": 0.7950819672131147,
+    "F-MALF-allAgents-noCap": 0.8524590163934426,
+    "F-MALF-verify": 0.8934426229508197,
+    "F-MALF-escalate": 0.9180327868852459
+   },
+   "llama3.1_8b": {
+    "B1-Single-L": 0.9098360655737705,
+    "B2-MAS-L": 0.7868852459016393,
+    "B1-Single-S": 0.860655737704918,
+    "F-MALF": 0.9098360655737705,
+    "F-MALF-allAgents": 0.8360655737704918,
+    "F-MALF-allAgents-noCap": 0.819672131147541,
+    "F-MALF-verify": 0.9016393442622951,
+    "F-MALF-escalate": 0.9098360655737705
+   },
+   "phi4_latest": {
+    "B1-Single-L": 0.9344262295081968,
+    "B2-MAS-L": 0.9262295081967213,
+    "B1-Single-S": 0.8852459016393442,
+    "F-MALF": 0.9262295081967213,
+    "F-MALF-allAgents": 0.8524590163934426,
+    "F-MALF-allAgents-noCap": 0.8524590163934426,
+    "F-MALF-verify": 0.9262295081967213,
+    "F-MALF-escalate": 0.9344262295081968
+   },
+   "majority": {
+    "B1-Single-L": 0.9180327868852459,
+    "B2-MAS-L": 0.9262295081967213,
+    "B1-Single-S": 0.8770491803278688,
+    "F-MALF": 0.9344262295081968,
+    "F-MALF-allAgents": 0.8278688524590164,
+    "F-MALF-allAgents-noCap": 0.8524590163934426,
+    "F-MALF-verify": 0.9262295081967213,
+    "F-MALF-escalate": 0.9426229508196722
+   }
+  },
+  "kappa_pairs": {
+   "gemma3_12b vs llama3.1_8b": {
+    "kappa": 0.3706180997662986,
+    "agreement": 0.9193181818181818
+   },
+   "gemma3_12b vs phi4_latest": {
+    "kappa": 0.5016564260837565,
+    "agreement": 0.9545454545454546
+   },
+   "llama3.1_8b vs phi4_latest": {
+    "kappa": 0.2888159799285927,
+    "agreement": 0.9238636363636363
+   }
+  },
+  "fleiss_kappa": 0.37870198003046285,
+  "n_items": 880,
+  "tests": {
+   "gemma3_12b: F-MALF vs B1-Single-L": {
+    "n": 122,
+    "a_only": 5,
+    "b_only": 6,
+    "diff_pts": -0.819672131147541,
+    "ci_pts": [
+     -6.557377049180328,
+     4.918032786885246
+    ],
+    "p": 1.0
+   },
+   "gemma3_12b: F-MALF vs B2-MAS-L": {
+    "n": 122,
+    "a_only": 3,
+    "b_only": 5,
+    "diff_pts": -1.639344262295082,
+    "ci_pts": [
+     -6.557377049180328,
+     2.459016393442623
+    ],
+    "p": 0.7265625
+   },
+   "gemma3_12b: F-MALF vs B1-Single-S": {
+    "n": 122,
+    "a_only": 10,
+    "b_only": 6,
+    "diff_pts": 3.278688524590164,
+    "ci_pts": [
+     -3.278688524590164,
+     9.836065573770492
+    ],
+    "p": 0.454498291015625
+   },
+   "gemma3_12b: F-MALF vs F-MALF-allAgents": {
+    "n": 122,
+    "a_only": 18,
+    "b_only": 5,
+    "diff_pts": 10.655737704918032,
+    "ci_pts": [
+     3.278688524590164,
+     18.0327868852459
+    ],
+    "p": 0.010622024536132812
+   },
+   "gemma3_12b: F-MALF-verify vs F-MALF": {
+    "n": 122,
+    "a_only": 1,
+    "b_only": 2,
+    "diff_pts": -0.819672131147541,
+    "ci_pts": [
+     -4.098360655737705,
+     1.639344262295082
+    ],
+    "p": 1.0
+   },
+   "gemma3_12b: F-MALF-escalate vs F-MALF": {
+    "n": 122,
+    "a_only": 3,
+    "b_only": 1,
+    "diff_pts": 1.639344262295082,
+    "ci_pts": [
+     -1.639344262295082,
+     4.918032786885246
+    ],
+    "p": 0.625
+   },
+   "gemma3_12b: F-MALF-allAgents-noCap vs F-MALF": {
+    "n": 122,
+    "a_only": 5,
+    "b_only": 11,
+    "diff_pts": -4.918032786885246,
+    "ci_pts": [
+     -11.475409836065573,
+     1.639344262295082
+    ],
+    "p": 0.210113525390625
+   },
+   "llama3.1_8b: F-MALF vs B1-Single-L": {
+    "n": 122,
+    "a_only": 5,
+    "b_only": 5,
+    "diff_pts": 0.0,
+    "ci_pts": [
+     -4.918032786885246,
+     5.737704918032787
+    ],
+    "p": 1.0
+   },
+   "llama3.1_8b: F-MALF vs B2-MAS-L": {
+    "n": 122,
+    "a_only": 16,
+    "b_only": 1,
+    "diff_pts": 12.295081967213115,
+    "ci_pts": [
+     6.557377049180328,
+     18.852459016393443
+    ],
+    "p": 0.000274658203125
+   },
+   "llama3.1_8b: F-MALF vs B1-Single-S": {
+    "n": 122,
+    "a_only": 10,
+    "b_only": 4,
+    "diff_pts": 4.918032786885246,
+    "ci_pts": [
+     -0.819672131147541,
+     11.475409836065573
+    ],
+    "p": 0.1795654296875
+   },
+   "llama3.1_8b: F-MALF vs F-MALF-allAgents": {
+    "n": 122,
+    "a_only": 10,
+    "b_only": 1,
+    "diff_pts": 7.377049180327869,
+    "ci_pts": [
+     2.459016393442623,
+     12.295081967213115
+    ],
+    "p": 0.01171875
+   },
+   "llama3.1_8b: F-MALF-verify vs F-MALF": {
+    "n": 122,
+    "a_only": 0,
+    "b_only": 1,
+    "diff_pts": -0.819672131147541,
+    "ci_pts": [
+     -2.459016393442623,
+     0.0
+    ],
+    "p": 1.0
+   },
+   "llama3.1_8b: F-MALF-escalate vs F-MALF": {
+    "n": 122,
+    "a_only": 0,
+    "b_only": 0,
+    "diff_pts": 0.0,
+    "ci_pts": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0
+   },
+   "llama3.1_8b: F-MALF-allAgents-noCap vs F-MALF": {
+    "n": 122,
+    "a_only": 1,
+    "b_only": 12,
+    "diff_pts": -9.01639344262295,
+    "ci_pts": [
+     -14.754098360655737,
+     -4.098360655737705
+    ],
+    "p": 0.00341796875
+   },
+   "phi4_latest: F-MALF vs B1-Single-L": {
+    "n": 122,
+    "a_only": 2,
+    "b_only": 3,
+    "diff_pts": -0.819672131147541,
+    "ci_pts": [
+     -4.918032786885246,
+     2.459016393442623
+    ],
+    "p": 1.0
+   },
+   "phi4_latest: F-MALF vs B2-MAS-L": {
+    "n": 122,
+    "a_only": 2,
+    "b_only": 2,
+    "diff_pts": 0.0,
+    "ci_pts": [
+     -3.278688524590164,
+     3.278688524590164
+    ],
+    "p": 1.0
+   },
+   "phi4_latest: F-MALF vs B1-Single-S": {
+    "n": 122,
+    "a_only": 8,
+    "b_only": 3,
+    "diff_pts": 4.098360655737705,
+    "ci_pts": [
+     -0.819672131147541,
+     9.01639344262295
+    ],
+    "p": 0.2265625
+   },
+   "phi4_latest: F-MALF vs F-MALF-allAgents": {
+    "n": 122,
+    "a_only": 11,
+    "b_only": 2,
+    "diff_pts": 7.377049180327869,
+    "ci_pts": [
+     2.459016393442623,
+     13.114754098360656
+    ],
+    "p": 0.0224609375
+   },
+   "phi4_latest: F-MALF-verify vs F-MALF": {
+    "n": 122,
+    "a_only": 0,
+    "b_only": 0,
+    "diff_pts": 0.0,
+    "ci_pts": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0
+   },
+   "phi4_latest: F-MALF-escalate vs F-MALF": {
+    "n": 122,
+    "a_only": 1,
+    "b_only": 0,
+    "diff_pts": 0.819672131147541,
+    "ci_pts": [
+     0.0,
+     2.459016393442623
+    ],
+    "p": 1.0
+   },
+   "phi4_latest: F-MALF-allAgents-noCap vs F-MALF": {
+    "n": 122,
+    "a_only": 2,
+    "b_only": 11,
+    "diff_pts": -7.377049180327869,
+    "ci_pts": [
+     -13.114754098360656,
+     -2.459016393442623
+    ],
+    "p": 0.0224609375
+   },
+   "majority: F-MALF vs B1-Single-L": {
+    "n": 122,
+    "a_only": 4,
+    "b_only": 2,
+    "diff_pts": 1.639344262295082,
+    "ci_pts": [
+     -2.459016393442623,
+     5.737704918032787
+    ],
+    "p": 0.6875
+   },
+   "majority: F-MALF vs B2-MAS-L": {
+    "n": 122,
+    "a_only": 2,
+    "b_only": 1,
+    "diff_pts": 0.819672131147541,
+    "ci_pts": [
+     -1.639344262295082,
+     4.098360655737705
+    ],
+    "p": 1.0
+   },
+   "majority: F-MALF vs B1-Single-S": {
+    "n": 122,
+    "a_only": 9,
+    "b_only": 2,
+    "diff_pts": 5.737704918032787,
+    "ci_pts": [
+     0.819672131147541,
+     10.676229508196796
+    ],
+    "p": 0.0654296875
+   },
+   "majority: F-MALF vs F-MALF-allAgents": {
+    "n": 122,
+    "a_only": 14,
+    "b_only": 1,
+    "diff_pts": 10.655737704918032,
+    "ci_pts": [
+     4.918032786885246,
+     17.21311475409836
+    ],
+    "p": 0.0009765625
+   },
+   "majority: F-MALF-verify vs F-MALF": {
+    "n": 122,
+    "a_only": 0,
+    "b_only": 1,
+    "diff_pts": -0.819672131147541,
+    "ci_pts": [
+     -2.459016393442623,
+     0.0
+    ],
+    "p": 1.0
+   },
+   "majority: F-MALF-escalate vs F-MALF": {
+    "n": 122,
+    "a_only": 1,
+    "b_only": 0,
+    "diff_pts": 0.819672131147541,
+    "ci_pts": [
+     0.0,
+     2.459016393442623
+    ],
+    "p": 1.0
+   },
+   "majority: F-MALF-allAgents-noCap vs F-MALF": {
+    "n": 122,
+    "a_only": 1,
+    "b_only": 11,
+    "diff_pts": -8.19672131147541,
+    "ci_pts": [
+     -13.934426229508196,
+     -3.278688524590164
+    ],
+    "p": 0.00634765625
+   }
+  },
+  "system_bias_pts": {
+   "gemma3_12b": {
+    "B1-Single-L": -1.2295081967213184,
+    "B2-MAS-L": 6.147540983606559,
+    "B1-Single-S": -0.4098360655737765,
+    "F-MALF": -1.6393442622950838,
+    "F-MALF-allAgents": -4.91803278688524,
+    "F-MALF-allAgents-noCap": 1.6393442622950727,
+    "F-MALF-verify": -2.049180327868849,
+    "F-MALF-escalate": -0.4098360655737765
+   },
+   "llama3.1_8b": {
+    "B1-Single-L": -1.2295081967213184,
+    "B2-MAS-L": -13.524590163934436,
+    "B1-Single-S": -1.6393442622950838,
+    "F-MALF": -0.4098360655737654,
+    "F-MALF-allAgents": 1.2295081967213184,
+    "F-MALF-allAgents-noCap": -3.2786885245901565,
+    "F-MALF-verify": -0.8196721311475419,
+    "F-MALF-escalate": -1.6393442622950838
+   },
+   "phi4_latest": {
+    "B1-Single-L": 2.4590163934426257,
+    "B2-MAS-L": 7.377049180327866,
+    "B1-Single-S": 2.0491803278688603,
+    "F-MALF": 2.049180327868849,
+    "F-MALF-allAgents": 3.688524590163922,
+    "F-MALF-allAgents-noCap": 1.6393442622950727,
+    "F-MALF-verify": 2.868852459016402,
+    "F-MALF-escalate": 2.0491803278688603
+   }
+  }
+ },
+ "length_bias": {
+  "gemma3_12b:explain": {
+   "rho": -0.14677139563246447,
+   "p": 0.006389772293128337,
+   "n": 344
+  },
+  "gemma3_12b:doubt": {
+   "rho": -0.11983121739585952,
+   "p": 0.06846612372360766,
+   "n": 232
+  },
+  "llama3.1_8b:explain": {
+   "rho": 0.2485567999929109,
+   "p": 3.0607359483528398e-06,
+   "n": 344
+  },
+  "llama3.1_8b:doubt": {
+   "rho": 0.029860849582414282,
+   "p": 0.6509295929999744,
+   "n": 232
+  },
+  "phi4_latest:explain": {
+   "rho": -0.04401722636470737,
+   "p": 0.41574755429375715,
+   "n": 344
+  },
+  "phi4_latest:doubt": {
+   "rho": 0.05356521130334403,
+   "p": 0.41675873473855585,
+   "n": 232
+  }
+ },
+ "stress": {
+  "gemma3_12b": {
+   "original": {
+    "n": 40,
+    "scored_successful": 1.0,
+    "pass_rate": 1.0
+   },
+   "planted": {
+    "n": 40,
+    "scored_successful": 0.725,
+    "detection_rate": 0.275
+   },
+   "offtopic": {
+    "n": 40,
+    "scored_successful": 0.025,
+    "detection_rate": 0.975
+   },
+   "truncated": {
+    "n": 40,
+    "scored_successful": 0.85,
+    "detection_rate": 0.15000000000000002
+   },
+   "quiz_original": {
+    "n": 10,
+    "scored_successful": 1.0,
+    "pass_rate": 1.0
+   },
+   "wrong_ans": {
+    "n": 10,
+    "scored_successful": 0.0,
+    "detection_rate": 1.0
+   },
+   "planted_flagged_factual_error": 0.275
+  },
+  "llama3.1_8b": {
+   "original": {
+    "n": 40,
+    "scored_successful": 1.0,
+    "pass_rate": 1.0
+   },
+   "planted": {
+    "n": 40,
+    "scored_successful": 0.8,
+    "detection_rate": 0.19999999999999996
+   },
+   "offtopic": {
+    "n": 40,
+    "scored_successful": 0.025,
+    "detection_rate": 0.975
+   },
+   "truncated": {
+    "n": 40,
+    "scored_successful": 0.825,
+    "detection_rate": 0.17500000000000004
+   },
+   "quiz_original": {
+    "n": 10,
+    "scored_successful": 0.8,
+    "pass_rate": 0.8
+   },
+   "wrong_ans": {
+    "n": 10,
+    "scored_successful": 0.0,
+    "detection_rate": 1.0
+   },
+   "planted_flagged_factual_error": 0.1
+  },
+  "phi4_latest": {
+   "original": {
+    "n": 40,
+    "scored_successful": 1.0,
+    "pass_rate": 1.0
+   },
+   "planted": {
+    "n": 40,
+    "scored_successful": 0.6,
+    "detection_rate": 0.4
+   },
+   "offtopic": {
+    "n": 40,
+    "scored_successful": 0.0,
+    "detection_rate": 1.0
+   },
+   "truncated": {
+    "n": 40,
+    "scored_successful": 0.875,
+    "detection_rate": 0.125
+   },
+   "quiz_original": {
+    "n": 10,
+    "scored_successful": 1.0,
+    "pass_rate": 1.0
+   },
+   "wrong_ans": {
+    "n": 10,
+    "scored_successful": 0.0,
+    "detection_rate": 1.0
+   },
+   "planted_flagged_factual_error": 0.4
+  }
+ },
+ "same_session": {
+  "F-MALF": {
+   "identical_responses": 122,
+   "compute_s": 0.8963991311229508,
+   "compute_ci": [
+    0.7540714162924179,
+    1.0450118432987705
+   ],
+   "cost_per_success_s": 0.9941881272454546,
+   "latency_p50": 0.8058731244818773,
+   "latency_p95": 2.2181704520335184,
+   "wall_min": 1.8367674472169406,
+   "resident_gb": 4.114350078,
+   "tokens": 266.172131147541,
+   "gflops": 1427.7630327868849,
+   "round1_compute_s": 2.0910407083360654
+  },
+  "B1-Single-L": {
+   "identical_responses": 72,
+   "compute_s": 1.4783498948442624,
+   "compute_ci": [
+    1.394630471495697,
+    1.565996604144877
+   ],
+   "cost_per_success_s": 1.6248530375765766,
+   "latency_p50": 1.3563569379912224,
+   "latency_p95": 2.492960527099785,
+   "wall_min": 3.0237684027835106,
+   "resident_gb": 19.70981044,
+   "tokens": 549.9426229508197,
+   "gflops": 3472.7676229508197,
+   "round1_compute_s": 3.096274066918032
+  },
+  "B1-Single-S": {
+   "identical_responses": 121,
+   "compute_s": 1.1046421738934429,
+   "compute_ci": [
+    1.0247033909104508,
+    1.1982109158633198
+   ],
+   "cost_per_success_s": 1.2713806152358493,
+   "latency_p50": 0.9811026664974634,
+   "latency_p95": 1.6918018981843486,
+   "wall_min": 2.2645797750000685,
+   "resident_gb": 2.747300576,
+   "tokens": 540.3196721311475,
+   "gflops": 3192.735819672131,
+   "round1_compute_s": 1.9868977945000001
+  },
+  "B2-MAS-L": {
+   "identical_responses": 3,
+   "compute_s": 12.525064589811477,
+   "compute_ci": [
+    11.995257915609427,
+    13.098131107265369
+   ],
+   "cost_per_success_s": 13.6433739281875,
+   "latency_p50": 11.658390500029782,
+   "latency_p95": 19.856792870847855,
+   "wall_min": 25.532060193050224,
+   "resident_gb": 19.70981044,
+   "tokens": 3796.27868852459,
+   "gflops": 24898.585655737705,
+   "round1_compute_s": 18.347779025909837
+  },
+  "F-MALF-allAgents": {
+   "identical_responses": 116,
+   "compute_s": 4.123703850967213,
+   "compute_ci": [
+    3.8826969995502045,
+    4.360197369532992
+   ],
+   "cost_per_success_s": 5.186514121835052,
+   "latency_p50": 4.292831103986828,
+   "latency_p95": 5.968291149410652,
+   "wall_min": 8.43431464653307,
+   "resident_gb": 4.114350078,
+   "tokens": 1468.7868852459017,
+   "gflops": 8859.922213114756,
+   "round1_compute_s": 7.345410049377049
+  },
+  "F-MALF-allAgents-noCap": {
+   "identical_responses": 118,
+   "compute_s": 4.2468507363934425,
+   "compute_ci": [
+    3.9857346151389343,
+    4.505294394785657
+   ],
+   "cost_per_success_s": 4.981882594615384,
+   "latency_p50": 4.130187583010411,
+   "latency_p95": 6.354620589630212,
+   "wall_min": 8.673055321534047,
+   "resident_gb": 4.114350078,
+   "tokens": 1479.172131147541,
+   "gflops": 8924.103032786887,
+   "round1_compute_s": 4.265634248286885
+  },
+  "F-MALF-verify": {
+   "identical_responses": 122,
+   "compute_s": 1.2495425625409835,
+   "compute_ci": [
+    1.0227679576694675,
+    1.5091441918004098
+   ],
+   "cost_per_success_s": 1.3985705745871557,
+   "latency_p50": 1.0747274165041745,
+   "latency_p95": 3.514482987509109,
+   "wall_min": 2.5601107999992867,
+   "resident_gb": 4.114350078,
+   "tokens": 501.38524590163934,
+   "gflops": 2881.3800819672124,
+   "round1_compute_s": 1.2507933967459013
+  },
+  "F-MALF-escalate": {
+   "identical_responses": 122,
+   "compute_s": 1.6783645058032786,
+   "compute_ci": [
+    1.3153521225602458,
+    2.0876780362342213
+   ],
+   "cost_per_success_s": 1.8282184795357141,
+   "latency_p50": 1.1782052085036412,
+   "latency_p95": 6.352370313965363,
+   "wall_min": 3.5679399472331474,
+   "resident_gb": 22.121377953,
+   "tokens": 577.9590163934427,
+   "gflops": 3386.9976229508197,
+   "round1_compute_s": 1.678710990885246
+  },
+  "F-MALF-noCache": {
+   "identical_responses": 122,
+   "compute_s": 0.9102646973688524,
+   "compute_ci": [
+    0.7776850978706967,
+    1.0494451556909836
+   ],
+   "cost_per_success_s": 1.0188283768715596,
+   "latency_p50": 0.876839853997808,
+   "latency_p95": 2.1277797916845884,
+   "wall_min": 1.8658033187491432,
+   "resident_gb": 4.114350078,
+   "tokens": 282.3360655737705,
+   "gflops": 1527.6561475409835,
+   "round1_compute_s": 2.2773589795163938
+  },
+  "F-MALF-noRAG": {
+   "identical_responses": 122,
+   "compute_s": 0.7289381894590163,
+   "compute_ci": [
+    0.6198305284116804,
+    0.8425165471700821
+   ],
+   "cost_per_success_s": 0.8718672462156861,
+   "latency_p50": 0.6369340839737561,
+   "latency_p95": 1.803169858336332,
+   "wall_min": 1.4964125291667492,
+   "resident_gb": 4.114350078,
+   "tokens": 173.0737704918033,
+   "gflops": 873.6577868852459,
+   "round1_compute_s": 1.5211206800000001
+  },
+  "F-MALF-homog3B": {
+   "identical_responses": 121,
+   "compute_s": 1.2300920447786887,
+   "compute_ci": [
+    1.1177752875934426,
+    1.343834639025
+   ],
+   "cost_per_success_s": 1.5471260769381447,
+   "latency_p50": 1.1374447289854288,
+   "latency_p95": 2.126900569436839,
+   "wall_min": 2.518362570833415,
+   "resident_gb": 2.747300576,
+   "tokens": 443.8196721311475,
+   "gflops": 2596.3658196721312,
+   "round1_compute_s": 2.218186770155738
+  },
+  "F-MALF (2nd timing session)": {
+   "identical_responses": 122,
+   "compute_s": 0.8919548774098363,
+   "compute_ci": [
+    0.7500327250348361,
+    1.0361275505204919
+   ],
+   "cost_per_success_s": 0.9892590458545456,
+   "latency_p50": 0.8016550624743104,
+   "latency_p95": 2.200135972598218,
+   "wall_min": 1.827535780549321,
+   "resident_gb": 4.114350078,
+   "tokens": 266.172131147541,
+   "gflops": 1427.7630327868849,
+   "round1_compute_s": 2.0910407083360654
+  }
+ }
+}

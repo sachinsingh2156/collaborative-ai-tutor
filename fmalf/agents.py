@@ -68,3 +68,13 @@ def user_msg(course, turn, notes=""):
     else:
         body = "Student: " + turn["text"]
     return ctx_notes(notes) + "\n" + body
+
+# --- Round 2 (supervisor comments) -------------------------------------------
+# 2A: identical to SYNTH but without the word limit (tests whether the 180-word cap caused the fan-out drop).
+SYNTH_NOCAP = SYNTH.replace(" Keep it under 180 words.", "")
+# 3A/3C: sequential checker. Sees one draft (not a crowd) and either approves it or corrects it.
+VERIFY = (f"You are the Verifier agent of an AI tutoring system for {COURSE}. Another agent drafted a reply to the "
+          "student. Check the draft against the course notes and the student's message: it must be technically "
+          "accurate, answer what was actually asked and, if the student holds a mistaken belief, say clearly that it "
+          "is mistaken and correct it. If the draft meets all of these, reply with exactly: APPROVED\n"
+          "Otherwise reply with 'REVISED:' followed by a corrected reply to the student, under 180 words.")

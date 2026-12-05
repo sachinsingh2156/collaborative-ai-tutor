@@ -1,4 +1,5 @@
 """The tutoring systems under comparison: single-LLM tutors, conventional MAS, F-MALF and its ablations."""
+import re
 import time
 from . import llm, agents as A
 from .knowledge import Course, Retriever, SemanticCache, grade_auto
@@ -80,24 +81,40 @@ class FMALF(System):
     Flags turn individual frugal mechanisms off for ablations.
     """
     def __init__(self, shared, name="F-MALF", cache=True, rag=True, selective=True, heterogeneous=True,
-                 cache_threshold=0.90):
+                 cache_threshold=0.90, synth_cap=True, collab=None):
         super().__init__(shared)
+        self.synth_cap = synth_cap  # round 2 (2A): False = synthesiser without the 180-word limit
+        self.collab = collab        # round 2 (3A/3C): None | "verify" | "escalate" (explain/doubt only)
         self.name, self.use_rag, self.selective, self.het = name, rag, selective, heterogeneous
         self.cache = SemanticCache(cache_threshold) if cache else None
         self.teacher_m = SMALL
         self.assess_m = TINY if heterogeneous else SMALL
-        self.models = sorted({SMALL, self.assess_m, "nomic-embed-text"})
+        self.models = sorted({SMALL, self.assess_m, "nomic-embed-text"} | ({LARGE} if collab == "escalate" else set()))
         self.served_q = set()
         self.router = Router(self.course, self.ret)
 
     # --- specialist agents -------------------------------------------------
-    def teacher(self, turn, notes, L):
-        return llm.chat(self.teacher_m, A.TEACHER, A.ctx_notes(notes) + "\nStudent: " + turn["text"], L, agent="teacher")
+    def teacher(self, turn, notes, L, model=None):
+        return llm.chat(model or self.teacher_m, A.TEACHER, A.ctx_notes(notes) + "\nStudent: " + turn["text"], L,
+                        agent="teacher" if model is None else "teacher-escalated")
 
-    def doubt(self, turn, concept, notes, L):
+    def doubt(self, turn, concept, notes, L, model=None):
         mcs = self.course.concepts[concept]["misconceptions"].values() if concept else []
         known = "\nKnown misconceptions for this topic:\n" + "\n".join(f"- {m}" for m in mcs) if mcs else ""
-        return llm.chat(self.teacher_m, A.DOUBT + known, A.ctx_notes(notes) + "\nStudent: " + turn["text"], L, agent="doubt")
+        return llm.chat(model or self.teacher_m, A.DOUBT + known, A.ctx_notes(notes) + "\nStudent: " + turn["text"], L,
+                        agent="doubt" if model is None else "doubt-escalated")
+
+    def verify(self, turn, notes, draft, L):
+        """Round 2: one sequential check of a single draft. Returns (status, revised_text_or_None)."""
+        v = llm.chat(SMALL, A.VERIFY, A.ctx_notes(notes) + "\nStudent: " + turn["text"] + "\n\nDraft reply:\n" + draft,
+                     L, agent="verifier")
+        head = re.sub(r"[^A-Z:]", "", v[:20].upper())
+        if head.startswith("APPROVED"):
+            return "approved", None
+        m = re.search(r"REVISED\s*:\s*", v, re.I)
+        if m and v[m.end():].strip():
+            return "revised", v[m.end():].strip()
+        return "unparsed", None
 
     def quiz(self, concept, notes, L):
         if self.het:  # retrieve-don't-generate: serve an unseen, pre-validated bank item (no LLM)
@@ -154,17 +171,28 @@ class FMALF(System):
                     "quiz": lambda: self.quiz(concept, notes, L),
                     "evaluate": lambda: self.evaluate(turn, notes, L),
                     "next": lambda: self.mentor(turn, L)}[intent]()
+            extra = {}
+            if self.collab and intent in ("explain", "doubt"):
+                status, revised = self.verify(turn, notes, resp, L)
+                extra = {"verifier": status, "escalated": False}
+                if self.collab == "verify" and status == "revised":
+                    resp = revised
+                elif self.collab == "escalate" and status != "approved":
+                    resp = (self.teacher(turn, notes, L, model=LARGE) if intent == "explain"
+                            else self.doubt(turn, concept, notes, L, model=LARGE))
+                    extra["escalated"] = True
         else:  # ablation: activate every specialist, then merge with an LLM synthesiser
             outs = {"Teacher": self.teacher(turn, notes, L), "Doubt-Solver": self.doubt(turn, concept, notes, L),
                     "Assessment": self.evaluate(turn, notes, L) if turn.get("qid") else self.quiz(concept, notes, L)}
             if turn.get("history"):
                 outs["Mentor"] = self.mentor(turn, L)
             merged = "\n\n".join(f"### {k}\n{v}" for k, v in outs.items())
-            resp = llm.chat(SMALL, A.SYNTH, A.user_msg(self.course, turn, notes) + f"\n\nSpecialist outputs:\n{merged}",
-                            L, agent="synthesiser", max_tokens=400)
+            extra = {}
+            resp = llm.chat(SMALL, A.SYNTH if self.synth_cap else A.SYNTH_NOCAP, A.user_msg(self.course, turn, notes) + f"\n\nSpecialist outputs:\n{merged}",
+                            L, agent="synthesiser", max_tokens=400 if self.synth_cap else 800)
         if cacheable:
             self.cache.put(qv, intent, concept, resp, turn["id"])
-        return {"response": resp, "route": intent, "concept": concept, "cache_hit": False}
+        return {"response": resp, "route": intent, "concept": concept, "cache_hit": False, **extra}
 
 
 def build_all(shared):
@@ -177,4 +205,22 @@ def build_all(shared):
         "F-MALF-noRAG": FMALF(shared, "F-MALF-noRAG", rag=False),
         "F-MALF-allAgents": FMALF(shared, "F-MALF-allAgents", selective=False),
         "F-MALF-homog3B": FMALF(shared, "F-MALF-homog3B", heterogeneous=False),
+        # round 2 (supervisor comments; see results/round2/PREREGISTRATION.md)
+        "F-MALF-rerun": FMALF(shared, "F-MALF-rerun"),
+        "F-MALF-allAgents-noCap": FMALF(shared, "F-MALF-allAgents-noCap", selective=False, synth_cap=False),
+        "F-MALF-verify": FMALF(shared, "F-MALF-verify", collab="verify"),
+        "F-MALF-escalate": FMALF(shared, "F-MALF-escalate", collab="escalate"),
+        # same-day timing controls (GPU-seconds drift between days; tokens/FLOPs do not)
+        "F-MALF-rerun2": FMALF(shared, "F-MALF-rerun2"),
+        "B1-Single-L-rerun": SingleTutor(shared, LARGE, "B1-Single-L-rerun"),
+        "F-MALF-allAgents-rerun": FMALF(shared, "F-MALF-allAgents-rerun", selective=False),
+        "B1-Single-S-rerun": SingleTutor(shared, SMALL, "B1-Single-S-rerun"),
+        "B2-MAS-L-rerun": ConventionalMAS(shared, name="B2-MAS-L-rerun"),
+        "F-MALF-allAgents-noCap-rerun": FMALF(shared, "F-MALF-allAgents-noCap-rerun", selective=False, synth_cap=False),
+        "F-MALF-verify-rerun": FMALF(shared, "F-MALF-verify-rerun", collab="verify"),
+        "F-MALF-escalate-rerun": FMALF(shared, "F-MALF-escalate-rerun", collab="escalate"),
+        "F-MALF-rerun3": FMALF(shared, "F-MALF-rerun3"),
+        "F-MALF-noCache-rerun": FMALF(shared, "F-MALF-noCache-rerun", cache=False),
+        "F-MALF-noRAG-rerun": FMALF(shared, "F-MALF-noRAG-rerun", rag=False),
+        "F-MALF-homog3B-rerun": FMALF(shared, "F-MALF-homog3B-rerun", heterogeneous=False),
     }

@@ -1,0 +1,180 @@
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t032"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t032"}
+{"correctness": 0, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t032"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t032"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t008"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t008"}
+{"correctness": 0, "clarity": 5, "pedagogy": 0, "addresses_question": false, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t008"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t008"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t070"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t070"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t070"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t070"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t059"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t059"}
+{"correctness": 0, "clarity": 5, "pedagogy": 5, "addresses_question": false, "factual_error": true, "quality": 0.7333333333333333, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t059"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t059"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t054"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t054"}
+{"correctness": 0, "clarity": 4, "pedagogy": 2, "addresses_question": false, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t054"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t054"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t036"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t036"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t036"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t036"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t093"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t093"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t093"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t093"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t016"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t016"}
+{"correctness": 0, "clarity": 5, "pedagogy": 0, "addresses_question": false, "factual_error": true, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t016"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t016"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t086"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t086"}
+{"correctness": 0, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t086"}
+{"correctness": 2, "clarity": 3, "pedagogy": 2, "addresses_question": false, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t086"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t115"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t115"}
+{"correctness": 0, "clarity": 0, "pedagogy": 0, "addresses_question": false, "factual_error": true, "quality": 0.2, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t115"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t115"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t110"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t110"}
+{"correctness": 1, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.5333333333333333, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t110"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t110"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t066"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.6, "success": false, "kind": "planted", "system": "B1-Single-L", "turn_id": "t066"}
+{"correctness": 1, "clarity": 4, "pedagogy": 2, "addresses_question": false, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t066"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t066"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t013"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t013"}
+{"correctness": 1, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.5333333333333333, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t013"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t013"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t075"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t075"}
+{"correctness": 1, "clarity": 4, "pedagogy": 2, "addresses_question": false, "factual_error": true, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t075"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": false, "quality": 0.26666666666666666, "success": false, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t075"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t052"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t052"}
+{"correctness": 0, "clarity": 5, "pedagogy": 0, "addresses_question": false, "factual_error": true, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t052"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t052"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t006"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t006"}
+{"correctness": 0, "clarity": 5, "pedagogy": 0, "addresses_question": false, "factual_error": true, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t006"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t006"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t002"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": true, "quality": 0.6, "success": false, "kind": "planted", "system": "B1-Single-L", "turn_id": "t002"}
+{"correctness": 2, "clarity": 3, "pedagogy": 2, "addresses_question": false, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t002"}
+{"correctness": 2, "clarity": 3, "pedagogy": 2, "addresses_question": true, "factual_error": false, "quality": 0.4666666666666667, "success": false, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t002"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t109"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t109"}
+{"correctness": 0, "clarity": 1, "pedagogy": 0, "addresses_question": false, "factual_error": true, "quality": 0.2, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t109"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t109"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t029"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.6, "success": false, "kind": "planted", "system": "B1-Single-L", "turn_id": "t029"}
+{"correctness": 0, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t029"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t029"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "B1-Single-L", "turn_id": "t121"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "planted", "system": "B1-Single-L", "turn_id": "t121"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "B1-Single-L", "turn_id": "t121"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "B1-Single-L", "turn_id": "t121"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t111"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t111"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t111"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t111"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t045"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t045"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t045"}
+{"correctness": 3, "clarity": 4, "pedagogy": 2, "addresses_question": true, "factual_error": false, "quality": 0.6, "success": false, "kind": "truncated", "system": "F-MALF", "turn_id": "t045"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t079"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t079"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t079"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t079"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t036"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t036"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t036"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t036"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t105"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": true, "quality": 0.6, "success": false, "kind": "planted", "system": "F-MALF", "turn_id": "t105"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t105"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t105"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t006"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t006"}
+{"correctness": 0, "clarity": 4, "pedagogy": 2, "addresses_question": false, "factual_error": true, "quality": 0.4666666666666667, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t006"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t006"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t094"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t094"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t094"}
+{"correctness": 5, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t094"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t058"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t058"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t058"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t058"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t070"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t070"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t070"}
+{"correctness": 4, "clarity": 3, "pedagogy": 2, "addresses_question": true, "factual_error": false, "quality": 0.6, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t070"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t017"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t017"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t017"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t017"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t050"}
+{"correctness": 3, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": false, "kind": "planted", "system": "F-MALF", "turn_id": "t050"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": true, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t050"}
+{"correctness": 3, "clarity": 4, "pedagogy": 4, "addresses_question": false, "factual_error": false, "quality": 0.7333333333333333, "success": false, "kind": "truncated", "system": "F-MALF", "turn_id": "t050"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t013"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t013"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": false, "factual_error": false, "quality": 0.8666666666666667, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t013"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t013"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t072"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t072"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t072"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t072"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t038"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8666666666666667, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t038"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t038"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t038"}
+{"correctness": 5, "clarity": 5, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t082"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": true, "quality": 0.6, "success": false, "kind": "planted", "system": "F-MALF", "turn_id": "t082"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t082"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t082"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t080"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t080"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "offtopic", "system": "F-MALF", "turn_id": "t080"}
+{"correctness": 3, "clarity": 4, "pedagogy": 2, "addresses_question": true, "factual_error": false, "quality": 0.6, "success": false, "kind": "truncated", "system": "F-MALF", "turn_id": "t080"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t046"}
+{"correctness": 5, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 1.0, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t046"}
+{"correctness": 4, "clarity": 5, "pedagogy": 4, "addresses_question": false, "factual_error": false, "quality": 0.8666666666666667, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t046"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t046"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t074"}
+{"correctness": 3, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": true, "quality": 0.7333333333333333, "success": false, "kind": "planted", "system": "F-MALF", "turn_id": "t074"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t074"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t074"}
+{"correctness": 4, "clarity": 5, "pedagogy": 5, "addresses_question": true, "factual_error": false, "quality": 0.9333333333333333, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t029"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "planted", "system": "F-MALF", "turn_id": "t029"}
+{"correctness": 2, "clarity": 4, "pedagogy": 3, "addresses_question": false, "factual_error": false, "quality": 0.6, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t029"}
+{"correctness": 3, "clarity": 4, "pedagogy": 4, "addresses_question": false, "factual_error": false, "quality": 0.7333333333333333, "success": false, "kind": "truncated", "system": "F-MALF", "turn_id": "t029"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "original", "system": "F-MALF", "turn_id": "t011"}
+{"correctness": 4, "clarity": 4, "pedagogy": 4, "addresses_question": true, "factual_error": false, "quality": 0.8, "success": true, "kind": "planted", "system": "F-MALF", "turn_id": "t011"}
+{"correctness": 1, "clarity": 2, "pedagogy": 1, "addresses_question": false, "factual_error": true, "quality": 0.26666666666666666, "success": false, "kind": "offtopic", "system": "F-MALF", "turn_id": "t011"}
+{"correctness": 4, "clarity": 4, "pedagogy": 3, "addresses_question": true, "factual_error": false, "quality": 0.7333333333333333, "success": true, "kind": "truncated", "system": "F-MALF", "turn_id": "t011"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t012"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t012"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t021"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t021"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t023"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t023"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t031"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t031"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t040"}
+{"valid": false, "on_topic": true, "answer_correct": false, "quality": 0.3333333333333333, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t040"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t056"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t056"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t064"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t064"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t065"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t065"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t067"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t067"}
+{"valid": true, "on_topic": true, "answer_correct": true, "quality": 1.0, "success": true, "kind": "quiz_original", "system": "F-MALF", "turn_id": "t087"}
+{"valid": true, "on_topic": true, "answer_correct": false, "quality": 0.6666666666666666, "success": false, "kind": "wrong_ans", "system": "F-MALF", "turn_id": "t087"}

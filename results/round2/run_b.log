@@ -1,0 +1,65 @@
+F-MALF-rerun2 0/122 1.5s
+F-MALF-rerun2 20/122 1.5s
+F-MALF-rerun2 40/122 0.0s
+F-MALF-rerun2 60/122 0.0s
+F-MALF-rerun2 80/122 1.2s
+F-MALF-rerun2 100/122 0.0s
+F-MALF-rerun2 120/122 0.7s
+F-MALF-rerun2 {'wall_s': 110.20604683301644, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+B1-Single-L-rerun 0/122 2.0s
+B1-Single-L-rerun 20/122 1.2s
+B1-Single-L-rerun 40/122 1.2s
+B1-Single-L-rerun 60/122 2.6s
+B1-Single-L-rerun 80/122 1.7s
+B1-Single-L-rerun 100/122 1.2s
+B1-Single-L-rerun 120/122 1.0s
+B1-Single-L-rerun {'wall_s': 181.42610416701064, 'resident_bytes': 19709810440, 'models': ['qwen3:30b-a3b', 'nomic-embed-text']}
+B1-Single-S-rerun 0/122 1.2s
+B1-Single-S-rerun 20/122 1.3s
+B1-Single-S-rerun 40/122 1.0s
+B1-Single-S-rerun 60/122 1.4s
+B1-Single-S-rerun 80/122 1.0s
+B1-Single-S-rerun 100/122 0.9s
+B1-Single-S-rerun 120/122 0.6s
+B1-Single-S-rerun {'wall_s': 135.87478650000412, 'resident_bytes': 2747300576, 'models': ['qwen2.5:3b', 'nomic-embed-text']}
+B2-MAS-L-rerun 0/122 11.0s
+B2-MAS-L-rerun 20/122 12.7s
+B2-MAS-L-rerun 40/122 11.1s
+B2-MAS-L-rerun 60/122 23.0s
+B2-MAS-L-rerun 80/122 12.4s
+B2-MAS-L-rerun 100/122 11.0s
+B2-MAS-L-rerun 120/122 11.4s
+B2-MAS-L-rerun {'wall_s': 1531.9236115830136, 'resident_bytes': 19709810440, 'models': ['qwen3:30b-a3b', 'nomic-embed-text']}
+F-MALF-allAgents-rerun 0/122 5.5s
+F-MALF-allAgents-rerun 20/122 5.5s
+F-MALF-allAgents-rerun 40/122 2.8s
+F-MALF-allAgents-rerun 60/122 4.5s
+F-MALF-allAgents-rerun 80/122 3.7s
+F-MALF-allAgents-rerun 100/122 4.1s
+F-MALF-allAgents-rerun 120/122 3.0s
+F-MALF-allAgents-rerun {'wall_s': 506.05887879198417, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-allAgents-noCap-rerun 0/122 5.9s
+F-MALF-allAgents-noCap-rerun 20/122 5.9s
+F-MALF-allAgents-noCap-rerun 40/122 3.1s
+F-MALF-allAgents-noCap-rerun 60/122 4.9s
+F-MALF-allAgents-noCap-rerun 80/122 3.9s
+F-MALF-allAgents-noCap-rerun 100/122 3.9s
+F-MALF-allAgents-noCap-rerun 120/122 3.9s
+F-MALF-allAgents-noCap-rerun {'wall_s': 520.3833192920429, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-verify-rerun 0/122 2.8s
+F-MALF-verify-rerun 20/122 1.8s
+F-MALF-verify-rerun 40/122 0.0s
+F-MALF-verify-rerun 60/122 0.0s
+F-MALF-verify-rerun 80/122 1.4s
+F-MALF-verify-rerun 100/122 0.0s
+F-MALF-verify-rerun 120/122 1.4s
+F-MALF-verify-rerun {'wall_s': 153.6066479999572, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-escalate-rerun 0/122 4.7s
+F-MALF-escalate-rerun 20/122 1.8s
+F-MALF-escalate-rerun 40/122 0.0s
+F-MALF-escalate-rerun 60/122 0.0s
+F-MALF-escalate-rerun 80/122 1.4s
+F-MALF-escalate-rerun 100/122 0.0s
+F-MALF-escalate-rerun 120/122 3.3s
+F-MALF-escalate-rerun {'wall_s': 214.07639683398884, 'resident_bytes': 22121377953, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b', 'qwen3:30b-a3b']}
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hROUND2B DONE

@@ -1,0 +1,56 @@
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hF-MALF-rerun 0/122 1.5s
+F-MALF-rerun 20/122 1.5s
+F-MALF-rerun 40/122 0.0s
+F-MALF-rerun 60/122 0.0s
+F-MALF-rerun 80/122 1.2s
+F-MALF-rerun 100/122 0.0s
+F-MALF-rerun 120/122 0.7s
+F-MALF-rerun {'wall_s': 110.31746916600969, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-allAgents-noCap 0/122 6.1s
+F-MALF-allAgents-noCap 20/122 5.9s
+F-MALF-allAgents-noCap 40/122 3.1s
+F-MALF-allAgents-noCap 60/122 4.9s
+F-MALF-allAgents-noCap 80/122 3.9s
+F-MALF-allAgents-noCap 100/122 4.1s
+F-MALF-allAgents-noCap 120/122 3.9s
+F-MALF-allAgents-noCap {'wall_s': 522.6849477079813, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-verify 0/122 2.8s
+F-MALF-verify 20/122 1.8s
+F-MALF-verify 40/122 0.0s
+F-MALF-verify 60/122 0.0s
+F-MALF-verify 80/122 1.4s
+F-MALF-verify 100/122 0.0s
+F-MALF-verify 120/122 1.4s
+F-MALF-verify {'wall_s': 153.78011662495555, 'resident_bytes': 4114350078, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b']}
+F-MALF-escalate 0/122 4.7s
+F-MALF-escalate 20/122 1.8s
+F-MALF-escalate 40/122 0.0s
+F-MALF-escalate 60/122 0.0s
+F-MALF-escalate 80/122 1.4s
+F-MALF-escalate 100/122 0.0s
+F-MALF-escalate 120/122 3.3s
+F-MALF-escalate {'wall_s': 214.12515687500127, 'resident_bytes': 22121377953, 'models': ['nomic-embed-text', 'qwen2.5:1.5b', 'qwen2.5:3b', 'qwen3:30b-a3b']}
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hjudged F-MALF-allAgents-noCap
+judged F-MALF-escalate
+judged F-MALF-rerun
+judged F-MALF-verify
+stress done gemma3:12b 180
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hjudged B1-Single-L
+judged B1-Single-S
+judged B2-MAS-L
+judged F-MALF-allAgents-noCap
+judged F-MALF-allAgents
+judged F-MALF-escalate
+judged F-MALF-verify
+judged F-MALF
+stress done llama3.1:8b 180
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hjudged B1-Single-L
+judged B1-Single-S
+judged B2-MAS-L
+judged F-MALF-allAgents-noCap
+judged F-MALF-allAgents
+judged F-MALF-escalate
+judged F-MALF-verify
+judged F-MALF
+stress done phi4:latest 180
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hROUND2 DONE
